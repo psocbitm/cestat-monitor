@@ -1,7 +1,7 @@
 # CESTAT keyword report
 
-**Range:** 29-11-2026 to 05-12-2026
-**Generated:** 29-11-2026 18:07:20 IST
+**Range:** 30-11-2026 to 06-12-2026
+**Generated:** 30-11-2026 04:00:02 IST
 
 ## Summary
 
@@ -37,4 +37,4 @@
 **Exclusions:** ACC IMPORT, ACC EXPORT, CC ACC, CUSTOMS ACC, AIR CARGO COMPLEX
 **Suppressed noisy hits:** 149 (ACC Limited (near ACC IMPORT): 118, ACC Limited (near CUSTOMS ACC): 21, ACC Limited (near CC ACC): 10)
 **Full report:** https://psocbitm.github.io/cestat-monitor/
-**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/46261696552
+**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/46316560997
