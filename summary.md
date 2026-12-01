@@ -1,23 +1,17 @@
 # CESTAT keyword report
 
-**Range:** 30-11-2026 to 06-12-2026
-**Generated:** 30-11-2026 19:58:49 IST
+**Range:** 01-12-2026 to 07-12-2026
+**Generated:** 01-12-2026 11:45:12 IST
 
 ## Summary
 
-- Matching PDFs: **11**
-- PDFs checked: **135**
+- Matching PDFs: **8**
+- PDFs checked: **108**
 - Failed searches: **0**
 - Failed PDFs: **0**
 
 ## Matches
 
-- **30-11-2026 DELHI** (SINGLE MEMBER (SM)) · PDF [113042](https://cestat.gov.in/openfilec/107079/113042#page=1) · Shree
-  page 1: …Excise, Jaipur VIPIN KHANDELWAL AND RAJESH BAIRAGI, ADV./DR vipinkhandelwal_24@yahoo.co.in 10 ST/50774/2026 M/s Jai Shree Balaji Mines & Minerals COMMISSIONER 
-- **30-11-2026 DELHI** (SERVICE TAX (DB)) · PDF [113053](https://cestat.gov.in/openfilec/107079/113053#page=2) · Shree
-  page 2: …PRIVATE LIMITED COMMISSIONER, CGST-DELHI EAST Vijai Kumar (Advocate)/DR vkumar_a@rediffmail.com 15 ST/51709/2022 SHREE VASU LOGISTICS LIMITED COMMISSIONER, CE 
-- **30-11-2026 MUMBAI** (EXCISE (DB)) · PDF [113135](https://cestat.gov.in/openfilec/127482/113135#page=1) · ACC Limited
-  page 1: …SERVICE TAX -GOA Colgate Palmolive (I) Ltd. DR/TRILEGAL mumbaicourtemail@trile gal.com E/1114/2012 4 E/1871/2012 ACC LTD. COMMISSIONER OF CENTRAL GOODS SERVICE
 - **01-12-2026 CHANDIGARH** (DIVISION BENCH) · PDF [113143](https://cestat.gov.in/openfilec/104044/113143#page=3) · Shree
   page 3: …KUMARAN & SRIDHARAN CHD/DR CESTAT.FILLINGCHD@LAKSHMISRI .COM Connected with Sr. No. 28 & 29 24 ST/60998/2018 MS SHREE BALAJI WAREHOUSE COMMISSIONER OF CENTRAL 
 - **01-12-2026 DELHI** (SERVICE TAX (DB)) · PDF [113055](https://cestat.gov.in/openfilec/107079/113055#page=1) · Shree
@@ -37,6 +31,6 @@
 
 **Keywords:** ACC Limited, Ambuja, Orient, Penna, Shree, DGTR, Anti-dumping, CVD, GMR
 **Exclusions:** ACC IMPORT, ACC EXPORT, CC ACC, CUSTOMS ACC, AIR CARGO COMPLEX
-**Suppressed noisy hits:** 155 (ACC Limited (near ACC IMPORT): 118, ACC Limited (near CUSTOMS ACC): 27, ACC Limited (near CC ACC): 10)
+**Suppressed noisy hits:** 137 (ACC Limited (near ACC IMPORT): 108, ACC Limited (near CUSTOMS ACC): 19, ACC Limited (near CC ACC): 10)
 **Full report:** https://psocbitm.github.io/cestat-monitor/
-**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/46435872329
+**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/46586956623
