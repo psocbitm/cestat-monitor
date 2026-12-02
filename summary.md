@@ -1,12 +1,12 @@
 # CESTAT keyword report
 
 **Range:** 02-12-2026 to 08-12-2026
-**Generated:** 02-12-2026 03:28:27 IST
+**Generated:** 02-12-2026 18:55:43 IST
 
 ## Summary
 
 - Matching PDFs: **4**
-- PDFs checked: **85**
+- PDFs checked: **92**
 - Failed searches: **0**
 - Failed PDFs: **0**
 
@@ -23,6 +23,6 @@
 
 **Keywords:** ACC Limited, Ambuja, Orient, Penna, Shree, DGTR, Anti-dumping, CVD, GMR
 **Exclusions:** ACC IMPORT, ACC EXPORT, CC ACC, CUSTOMS ACC, AIR CARGO COMPLEX
-**Suppressed noisy hits:** 127 (ACC Limited (near ACC IMPORT): 98, ACC Limited (near CUSTOMS ACC): 19, ACC Limited (near CC ACC): 10)
+**Suppressed noisy hits:** 133 (ACC Limited (near ACC IMPORT): 98, ACC Limited (near CUSTOMS ACC): 25, ACC Limited (near CC ACC): 10)
 **Full report:** https://psocbitm.github.io/cestat-monitor/
-**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/46752419946
+**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/46888859641

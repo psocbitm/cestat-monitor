@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T03:28:27+05:30",
+  "generated_at": "2026-12-02T18:55:43+05:30",
   "start_date": "02-12-2026",
   "end_date": "08-12-2026",
   "days": 7,
@@ -22,7 +22,7 @@
     "AIR CARGO COMPLEX"
   ],
   "suppressions": {
-    "ACC Limited (near CUSTOMS ACC)": 19,
+    "ACC Limited (near CUSTOMS ACC)": 25,
     "ACC Limited (near ACC IMPORT)": 98,
     "ACC Limited (near CC ACC)": 10
   },
@@ -96,6 +96,21 @@
           "url": "https://cestat.gov.in/openfilec/124438/113219",
           "result_type": "regular",
           "uploaded_at": "2026-11-30 14:49:39",
+          "bench_type": "SINGLE MEMBER (SM)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "02-12-2026",
+          "bench": "AHMEDABAD",
+          "bench_id": "124438",
+          "pdf_id": "113297",
+          "url": "https://cestat.gov.in/openfilec/124438/113297",
+          "result_type": "supplementary",
+          "uploaded_at": "2026-12-02 17:14:03",
           "bench_type": "SINGLE MEMBER (SM)",
           "status": "checked_no_match",
           "error": "",
@@ -409,6 +424,36 @@
           "url": "https://cestat.gov.in/openfilec/107079/113273",
           "result_type": "supplementary",
           "uploaded_at": "2026-12-01 17:27:57",
+          "bench_type": "SERVICE TAX (DB)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "02-12-2026",
+          "bench": "DELHI",
+          "bench_id": "107079",
+          "pdf_id": "113275",
+          "url": "https://cestat.gov.in/openfilec/107079/113275",
+          "result_type": "supplementary",
+          "uploaded_at": "2026-12-02 10:07:21",
+          "bench_type": "CUSTOM (DB)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "02-12-2026",
+          "bench": "DELHI",
+          "bench_id": "107079",
+          "pdf_id": "113276",
+          "url": "https://cestat.gov.in/openfilec/107079/113276",
+          "result_type": "supplementary",
+          "uploaded_at": "2026-12-02 10:09:32",
           "bench_type": "SERVICE TAX (DB)",
           "status": "checked_no_match",
           "error": "",
@@ -817,6 +862,36 @@
           "pages": 2,
           "text_status": "text_extracted",
           "matches": []
+        },
+        {
+          "date": "03-12-2026",
+          "bench": "CHANDIGARH",
+          "bench_id": "104044",
+          "pdf_id": "113292",
+          "url": "https://cestat.gov.in/openfilec/104044/113292",
+          "result_type": "supplementary",
+          "uploaded_at": "2026-12-02 16:18:26",
+          "bench_type": "SINGLE MEMBER (SM)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "03-12-2026",
+          "bench": "CHANDIGARH",
+          "bench_id": "104044",
+          "pdf_id": "113296",
+          "url": "https://cestat.gov.in/openfilec/104044/113296",
+          "result_type": "supplementary",
+          "uploaded_at": "2026-12-02 16:52:59",
+          "bench_type": "CENTRAL REGISTRY",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
         }
       ],
       "error": ""
@@ -1073,6 +1148,36 @@
           "status": "checked_no_match",
           "error": "",
           "pages": 2,
+          "text_status": "empty_text_possible_scan",
+          "matches": []
+        },
+        {
+          "date": "03-12-2026",
+          "bench": "KOLKATA",
+          "bench_id": "119315",
+          "pdf_id": "113287",
+          "url": "https://cestat.gov.in/openfilec/119315/113287",
+          "result_type": "supplementary",
+          "uploaded_at": "2026-12-02 14:07:47",
+          "bench_type": "DIVISION BENCH",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "empty_text_possible_scan",
+          "matches": []
+        },
+        {
+          "date": "03-12-2026",
+          "bench": "KOLKATA",
+          "bench_id": "119315",
+          "pdf_id": "113298",
+          "url": "https://cestat.gov.in/openfilec/119315/113298",
+          "result_type": "supplementary",
+          "uploaded_at": "2026-12-02 17:28:22",
+          "bench_type": "SINGLE MEMBER (SM)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
           "text_status": "empty_text_possible_scan",
           "matches": []
         }
