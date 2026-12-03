@@ -1,19 +1,17 @@
 # CESTAT keyword report
 
-**Range:** 02-12-2026 to 08-12-2026
-**Generated:** 02-12-2026 18:55:43 IST
+**Range:** 03-12-2026 to 09-12-2026
+**Generated:** 03-12-2026 08:32:19 IST
 
 ## Summary
 
-- Matching PDFs: **4**
-- PDFs checked: **92**
+- Matching PDFs: **3**
+- PDFs checked: **62**
 - Failed searches: **0**
 - Failed PDFs: **0**
 
 ## Matches
 
-- **02-12-2026 BANGALORE** (CUSTOM (DB)) · PDF [113111](https://cestat.gov.in/openfilec/129525/113111#page=3) · ACC Limited
-  page 3: …harish.solicitor@gmail.com 22 C/20266/2022 Semnox Solutions Private Limited Commissioner Of Customs Airport & Acc, Bangalore A.K.B. ASSOCIATES/DR consult@akbas
 - **03-12-2026 AHMEDABAD** (DIVISION BENCH) · PDF [113180](https://cestat.gov.in/openfilec/124438/113180#page=1) · Shree
   page 1: …DR/LAKSHMIKUMARAN & SRIDHARAN ADVOCATES cestat.filingahd@lakshmisri.co m REMAN DED FR OM Hon. SC 3 C/10780/2018 Shree Laxmi Fashion Commissioner of CUSTOMS,Ahm
 - **03-12-2026 CHENNAI** (CUSTOM (DB)) · PDF [113072](https://cestat.gov.in/openfilec/133568/113072#page=1) · Shree
@@ -23,6 +21,6 @@
 
 **Keywords:** ACC Limited, Ambuja, Orient, Penna, Shree, DGTR, Anti-dumping, CVD, GMR
 **Exclusions:** ACC IMPORT, ACC EXPORT, CC ACC, CUSTOMS ACC, AIR CARGO COMPLEX
-**Suppressed noisy hits:** 133 (ACC Limited (near ACC IMPORT): 98, ACC Limited (near CUSTOMS ACC): 25, ACC Limited (near CC ACC): 10)
+**Suppressed noisy hits:** 22 (ACC Limited (near CUSTOMS ACC): 12, ACC Limited (near ACC IMPORT): 8, ACC Limited (near CC ACC): 2)
 **Full report:** https://psocbitm.github.io/cestat-monitor/
-**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/46888859641
+**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/47023117573
