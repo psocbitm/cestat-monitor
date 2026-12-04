@@ -1,21 +1,17 @@
 # CESTAT keyword report
 
-**Range:** 03-12-2026 to 09-12-2026
-**Generated:** 03-12-2026 23:14:02 IST
+**Range:** 04-12-2026 to 10-12-2026
+**Generated:** 04-12-2026 10:27:02 IST
 
 ## Summary
 
 - Matching PDFs: **11**
-- PDFs checked: **132**
+- PDFs checked: **117**
 - Failed searches: **0**
 - Failed PDFs: **0**
 
 ## Matches
 
-- **03-12-2026 AHMEDABAD** (DIVISION BENCH) · PDF [113180](https://cestat.gov.in/openfilec/124438/113180#page=1) · Shree
-  page 1: …DR/LAKSHMIKUMARAN & SRIDHARAN ADVOCATES cestat.filingahd@lakshmisri.co m REMAN DED FR OM Hon. SC 3 C/10780/2018 Shree Laxmi Fashion Commissioner of CUSTOMS,Ahm
-- **03-12-2026 CHENNAI** (CUSTOM (DB)) · PDF [113072](https://cestat.gov.in/openfilec/133568/113072#page=1) · Shree
-  page 1: …(VIII),CC SEA Ch - VIII AGOL Associates/DR contact@agol.in 18 C/40177/2019 Commissioner of CUSTOMS, TUTICORIN Jai Shree Impex DR/IP 19 C/40603/2019 Jai Shree I
 - **04-12-2026 AHMEDABAD** (CENTRAL REGISTRY) · PDF [113204](https://cestat.gov.in/openfilec/124438/113204#page=1) · Shree
   page 1: …CENTRAL EXCISE, VADODARA Commr-appl-vad@gov.in HIRAK R SHAH CA advhirakshah@outlook.com COD & ors. 7 11282/2026 ST Shree Ashapura Construction cakbjadejanco1@g
 - **07-12-2026 AHMEDABAD** (DIVISION BENCH) · PDF [113408](https://cestat.gov.in/openfilec/124438/113408#page=1) · Shree
@@ -34,9 +30,13 @@
   page 1: …COMMISSIONER OF CGST AND CENTRAL EXCISE JAIPUR APRA AND ASSOCIATES LLP/DR anmol.gupta@aprafirm.com 6 ST/51200/2020 SHREE KRISHNA LOGISTICS PRINCIPAL COMMISSION
 - **09-12-2026 MUMBAI** (CUSTOM (DB)) · PDF [113347](https://cestat.gov.in/openfilec/127482/113347#page=1) · Shree
   page 1: …CUSTOMS-GOA FIVE STARS SHIPPING COMPANY PVT LTD DR/IP C/MISC/85542/2026 C/89917/2018 3 C/EH/87008/2026 C/EH/85034/2026 SHREE MALLIKARJUN SHIPPING P LTD COMMISS
+- **10-12-2026 CHANDIGARH** (SINGLE MEMBER (SM)) · PDF [113375](https://cestat.gov.in/openfilec/104044/113375#page=1) · Shree
+  page 1: …Commissioner Of Central Goods & Services Tax, Jalandhar Vardaan Malhotra/None Rmv.Gst@Gmail.Com 5 E/60327/2024 M/S Shree Sidhi Vinayak Alloys Commissioner Of C
+- **10-12-2026 CHENNAI** (CUSTOM (DB)) · PDF [113321](https://cestat.gov.in/openfilec/133568/113321#page=2) · Orient
+  page 2: …Venkatachalam S/DR 23 C/40196/2021 P T Ponnaiah COMMISSIONER OF CUSTOMS-Tuticorin Venkatachalam S/DR 24 C/40212/2021 ORIENT COLOR AR T PRINTERS PVT LT D COMMIS
 
 **Keywords:** ACC Limited, Ambuja, Orient, Penna, Shree, DGTR, Anti-dumping, CVD, GMR
 **Exclusions:** ACC IMPORT, ACC EXPORT, CC ACC, CUSTOMS ACC, AIR CARGO COMPLEX
-**Suppressed noisy hits:** 32 (ACC Limited (near ACC IMPORT): 14, ACC Limited (near CUSTOMS ACC): 14, ACC Limited (near CC ACC): 4)
+**Suppressed noisy hits:** 32 (ACC Limited (near CUSTOMS ACC): 18, ACC Limited (near ACC IMPORT): 8, ACC Limited (near CC ACC): 6)
 **Full report:** https://psocbitm.github.io/cestat-monitor/
-**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/47162133065
+**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/47268253203
