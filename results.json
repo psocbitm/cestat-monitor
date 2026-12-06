@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T04:37:47+05:30",
+  "generated_at": "2026-12-06T18:43:30+05:30",
   "start_date": "06-12-2026",
   "end_date": "12-12-2026",
   "days": 7,
@@ -24,7 +24,7 @@
   "suppressions": {
     "ACC Limited (near ACC IMPORT)": 10,
     "ACC Limited (near CUSTOMS ACC)": 6,
-    "ACC Limited (near CC ACC)": 4,
+    "ACC Limited (near CC ACC)": 2,
     "ACC Limited (near ACC EXPORT)": 4
   },
   "benches": [
@@ -686,40 +686,9 @@
         "value": "124438",
         "name": "AHMEDABAD"
       },
-      "status": "success_with_links",
-      "pdfs": [
-        {
-          "date": "08-12-2026",
-          "bench": "AHMEDABAD",
-          "bench_id": "124438",
-          "pdf_id": "113402",
-          "url": "https://cestat.gov.in/openfilec/124438/113402",
-          "result_type": "regular",
-          "uploaded_at": "2026-12-03 17:19:19",
-          "bench_type": "CENTRAL REGISTRY",
-          "status": "checked_no_match",
-          "error": "",
-          "pages": 1,
-          "text_status": "text_extracted",
-          "matches": []
-        },
-        {
-          "date": "08-12-2026",
-          "bench": "AHMEDABAD",
-          "bench_id": "124438",
-          "pdf_id": "113409",
-          "url": "https://cestat.gov.in/openfilec/124438/113409",
-          "result_type": "regular",
-          "uploaded_at": "2026-12-03 17:23:34",
-          "bench_type": "DIVISION BENCH",
-          "status": "checked_no_match",
-          "error": "",
-          "pages": 2,
-          "text_status": "text_extracted",
-          "matches": []
-        }
-      ],
-      "error": ""
+      "status": "failed",
+      "pdfs": [],
+      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7fa8312a4950>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
     },
     {
       "requested_date": "08-12-2026",
@@ -727,9 +696,9 @@
         "value": "109120",
         "name": "ALLAHABAD"
       },
-      "status": "failed",
+      "status": "success_empty",
       "pdfs": [],
-      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x77dcf4f22930>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
+      "error": ""
     },
     {
       "requested_date": "08-12-2026",
@@ -793,40 +762,9 @@
         "value": "104044",
         "name": "CHANDIGARH"
       },
-      "status": "success_with_links",
-      "pdfs": [
-        {
-          "date": "08-12-2026",
-          "bench": "CHANDIGARH",
-          "bench_id": "104044",
-          "pdf_id": "113370",
-          "url": "https://cestat.gov.in/openfilec/104044/113370",
-          "result_type": "regular",
-          "uploaded_at": "2026-12-03 16:24:54",
-          "bench_type": "SINGLE MEMBER (SM)",
-          "status": "checked_no_match",
-          "error": "",
-          "pages": 1,
-          "text_status": "text_extracted",
-          "matches": []
-        },
-        {
-          "date": "08-12-2026",
-          "bench": "CHANDIGARH",
-          "bench_id": "104044",
-          "pdf_id": "113373",
-          "url": "https://cestat.gov.in/openfilec/104044/113373",
-          "result_type": "regular",
-          "uploaded_at": "2026-12-03 16:26:18",
-          "bench_type": "CENTRAL REGISTRY",
-          "status": "checked_no_match",
-          "error": "",
-          "pages": 1,
-          "text_status": "text_extracted",
-          "matches": []
-        }
-      ],
-      "error": ""
+      "status": "failed",
+      "pdfs": [],
+      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7fa831bd68d0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
     },
     {
       "requested_date": "08-12-2026",
@@ -1088,10 +1026,10 @@
           "result_type": "regular",
           "uploaded_at": "2026-12-03 16:51:48",
           "bench_type": "SINGLE MEMBER (SM)",
-          "status": "checked_no_match",
-          "error": "",
-          "pages": 2,
-          "text_status": "empty_text_possible_scan",
+          "status": "failed",
+          "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /openfilec/119315/113387 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7fa83142a2d0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))",
+          "pages": 0,
+          "text_status": "not_processed",
           "matches": []
         }
       ],
@@ -1114,10 +1052,10 @@
           "result_type": "regular",
           "uploaded_at": "2026-12-03 16:04:09",
           "bench_type": "CUSTOM (DB)",
-          "status": "checked_no_match",
-          "error": "",
-          "pages": 2,
-          "text_status": "text_extracted",
+          "status": "failed",
+          "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /openfilec/127482/113346 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7fa8316c22d0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))",
+          "pages": 0,
+          "text_status": "not_processed",
           "matches": []
         },
         {
@@ -1323,10 +1261,10 @@
           "result_type": "regular",
           "uploaded_at": "2026-12-03 16:26:40",
           "bench_type": "CENTRAL REGISTRY",
-          "status": "checked_no_match",
-          "error": "",
-          "pages": 1,
-          "text_status": "text_extracted",
+          "status": "failed",
+          "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /openfilec/104044/113374 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7fa8316c1460>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))",
+          "pages": 0,
+          "text_status": "not_processed",
           "matches": []
         }
       ],
@@ -1743,25 +1681,9 @@
         "value": "109120",
         "name": "ALLAHABAD"
       },
-      "status": "success_with_links",
-      "pdfs": [
-        {
-          "date": "10-12-2026",
-          "bench": "ALLAHABAD",
-          "bench_id": "109120",
-          "pdf_id": "113366",
-          "url": "https://cestat.gov.in/openfilec/109120/113366",
-          "result_type": "regular",
-          "uploaded_at": "2026-12-03 16:20:42",
-          "bench_type": "SINGLE MEMBER (SM)",
-          "status": "checked_no_match",
-          "error": "",
-          "pages": 1,
-          "text_status": "text_extracted",
-          "matches": []
-        }
-      ],
-      "error": ""
+      "status": "failed",
+      "pdfs": [],
+      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7fa83134b260>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
     },
     {
       "requested_date": "10-12-2026",
@@ -1876,9 +1798,89 @@
         "value": "133568",
         "name": "CHENNAI"
       },
-      "status": "failed",
-      "pdfs": [],
-      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x77dcf4f23da0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
+      "status": "success_with_links",
+      "pdfs": [
+        {
+          "date": "10-12-2026",
+          "bench": "CHENNAI",
+          "bench_id": "133568",
+          "pdf_id": "113313",
+          "url": "https://cestat.gov.in/openfilec/133568/113313",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-03 14:57:28",
+          "bench_type": "SINGLE MEMBER (SM)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "10-12-2026",
+          "bench": "CHENNAI",
+          "bench_id": "133568",
+          "pdf_id": "113321",
+          "url": "https://cestat.gov.in/openfilec/133568/113321",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-03 15:13:44",
+          "bench_type": "CUSTOM (DB)",
+          "status": "matched",
+          "error": "",
+          "pages": 2,
+          "text_status": "text_extracted",
+          "matches": [
+            {
+              "keyword": "Orient",
+              "page": 2,
+              "snippet": "…Venkatachalam S/DR 23 C/40196/2021 P T Ponnaiah COMMISSIONER OF CUSTOMS-Tuticorin Venkatachalam S/DR 24 C/40212/2021 ORIENT COLOR AR T PRINTERS PVT LT D COMMISSIONER OF CUS TOMS-TUTICORIN Venkatachalam S/DR 25 C/40232/2021 N V Muralitharan…",
+              "confidence": "standard",
+              "matched_texts": [
+                "ORIENT"
+              ]
+            },
+            {
+              "keyword": "Orient",
+              "page": 2,
+              "snippet": "…MURALITHARAN COMMISSIONER OF CUS TOMS -COMMISSIONER OF CUSTOMS (IV), CHEN NAI Venkatachalam S/DR 31 C/40227/2022 ORIENT COLOR AR T PRINTERS PVT LT D COMMISSIONER OF CUS TOMS -COMMISSIONER OF CUSTOMS (IV), CHEN NAI Venkatachalam S/DR…",
+              "confidence": "standard",
+              "matched_texts": [
+                "ORIENT"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "10-12-2026",
+          "bench": "CHENNAI",
+          "bench_id": "133568",
+          "pdf_id": "113334",
+          "url": "https://cestat.gov.in/openfilec/133568/113334",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-03 15:34:19",
+          "bench_type": "CENTRAL REGISTRY",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "10-12-2026",
+          "bench": "CHENNAI",
+          "bench_id": "133568",
+          "pdf_id": "113340",
+          "url": "https://cestat.gov.in/openfilec/133568/113340",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-03 15:43:30",
+          "bench_type": "DIVISION BENCH",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        }
+      ],
+      "error": ""
     },
     {
       "requested_date": "10-12-2026",
@@ -1957,9 +1959,25 @@
         "value": "136507",
         "name": "HYDERABAD"
       },
-      "status": "failed",
-      "pdfs": [],
-      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x77dcf4f23500>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
+      "status": "success_with_links",
+      "pdfs": [
+        {
+          "date": "10-12-2026",
+          "bench": "HYDERABAD",
+          "bench_id": "136507",
+          "pdf_id": "113394",
+          "url": "https://cestat.gov.in/openfilec/136507/113394",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-03 16:59:25",
+          "bench_type": "SINGLE MEMBER (SM)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        }
+      ],
+      "error": ""
     },
     {
       "requested_date": "10-12-2026",
