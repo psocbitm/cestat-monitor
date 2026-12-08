@@ -1,12 +1,12 @@
 # CESTAT keyword report
 
 **Range:** 08-12-2026 to 14-12-2026
-**Generated:** 08-12-2026 10:11:55 IST
+**Generated:** 08-12-2026 20:56:18 IST
 
 ## Summary
 
-- Matching PDFs: **12**
-- PDFs checked: **105**
+- Matching PDFs: **13**
+- PDFs checked: **116**
 - Failed searches: **0**
 - Failed PDFs: **0**
 
@@ -18,6 +18,8 @@
   page 2: …SHARMA COMMISSIONER OF CENTRAL EXCISE & CGST-JODHPUR Bipin Garg & Co./DR bipingarg@bavm.legal 16 ST/50816/2024 SHREE SHYAM GRANITE MADANGANJ COMMISSIONER OF CG
 - **08-12-2026 DELHI** (CUSTOM (DB)) · PDF [113395](https://cestat.gov.in/openfilec/107079/113395#page=2) · ACC Limited
   page 2: …SHARMA ADV/DR ARUN16719 @GMAIL.COM 21. C/50159/2026 M/S ELENTEC INDIA PVT. LTD PRINCIPAL COMMISSI ONER OF CUSTOMS (A CC IMPORT)-NEW DELHI SIDDHARTH JOSHI, /DR 
+- **09-12-2026 CHANDIGARH** (DIVISION BENCH) · PDF [113526](https://cestat.gov.in/openfilec/104044/113526#page=1) · ACC Limited
+  page 1: …RESPONDENT REPRESENTATIVE REMARKS FOR PRONOUNCEMENT 1 E/61379/2019 Office Of The Commissioner, Central Excise,Shimla Ms Acc Ltd Dr/Ip O/R on 18.12.2026 Prepare
 - **09-12-2026 DELHI** (SINGLE MEMBER (SM)) · PDF [113355](https://cestat.gov.in/openfilec/107079/113355#page=1) · Shree
   page 1: …COMMISSIONER OF CENTRAL EXCISE & CGST-JABALPUR ARYA BHATT, ADVOCATE/DR aryabhattadv@gmail.com 8 ST/50145/2026 SHREE ANAND KHANIJ UDYOG PRINCIPAL COMMISSIONER O
 - **09-12-2026 DELHI** (SERVICE TAX (DB)) · PDF [113379](https://cestat.gov.in/openfilec/107079/113379#page=1) · Shree
@@ -41,4 +43,4 @@
 **Exclusions:** ACC IMPORT, ACC EXPORT, CC ACC, CUSTOMS ACC, AIR CARGO COMPLEX
 **Suppressed noisy hits:** 20 (ACC Limited (near ACC IMPORT): 8, ACC Limited (near ACC EXPORT): 4, ACC Limited (near CC ACC): 4, ACC Limited (near CUSTOMS ACC): 4)
 **Full report:** https://psocbitm.github.io/cestat-monitor/
-**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/47987381554
+**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/48085122936

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T10:11:55+05:30",
+  "generated_at": "2026-12-08T20:56:18+05:30",
   "start_date": "08-12-2026",
   "end_date": "14-12-2026",
   "days": 7,
@@ -763,6 +763,21 @@
           "pages": 1,
           "text_status": "text_extracted",
           "matches": []
+        },
+        {
+          "date": "09-12-2026",
+          "bench": "BANGALORE",
+          "bench_id": "129525",
+          "pdf_id": "113530",
+          "url": "https://cestat.gov.in/openfilec/129525/113530",
+          "result_type": "supplementary",
+          "uploaded_at": "2026-12-08 17:48:24",
+          "bench_type": "DIVISION BENCH",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
         }
       ],
       "error": ""
@@ -804,6 +819,76 @@
           "pages": 1,
           "text_status": "text_extracted",
           "matches": []
+        },
+        {
+          "date": "09-12-2026",
+          "bench": "CHANDIGARH",
+          "bench_id": "104044",
+          "pdf_id": "113518",
+          "url": "https://cestat.gov.in/openfilec/104044/113518",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-08 16:10:22",
+          "bench_type": "DIVISION BENCH",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "09-12-2026",
+          "bench": "CHANDIGARH",
+          "bench_id": "104044",
+          "pdf_id": "113519",
+          "url": "https://cestat.gov.in/openfilec/104044/113519",
+          "result_type": "supplementary",
+          "uploaded_at": "2026-12-08 16:11:10",
+          "bench_type": "DIVISION BENCH",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "09-12-2026",
+          "bench": "CHANDIGARH",
+          "bench_id": "104044",
+          "pdf_id": "113523",
+          "url": "https://cestat.gov.in/openfilec/104044/113523",
+          "result_type": "supplementary",
+          "uploaded_at": "2026-12-08 16:46:56",
+          "bench_type": "SINGLE MEMBER (SM)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "09-12-2026",
+          "bench": "CHANDIGARH",
+          "bench_id": "104044",
+          "pdf_id": "113526",
+          "url": "https://cestat.gov.in/openfilec/104044/113526",
+          "result_type": "supplementary",
+          "uploaded_at": "2026-12-08 17:07:11",
+          "bench_type": "DIVISION BENCH",
+          "status": "matched",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": [
+            {
+              "keyword": "ACC Limited",
+              "page": 1,
+              "snippet": "…RESPONDENT REPRESENTATIVE REMARKS FOR PRONOUNCEMENT 1 E/61379/2019 Office Of The Commissioner, Central Excise,Shimla Ms Acc Ltd Dr/Ip O/R on 18.12.2026 Prepared by - LDC Verified by - CM Dy/Asst. Registrar (Appeal Bench)",
+              "confidence": "high",
+              "matched_texts": [
+                "Acc Ltd"
+              ]
+            }
+          ]
         }
       ],
       "error": ""
@@ -888,6 +973,36 @@
           "status": "checked_no_match",
           "error": "",
           "pages": 2,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "09-12-2026",
+          "bench": "CHENNAI",
+          "bench_id": "133568",
+          "pdf_id": "113520",
+          "url": "https://cestat.gov.in/openfilec/133568/113520",
+          "result_type": "supplementary",
+          "uploaded_at": "2026-12-08 16:39:13",
+          "bench_type": "CUSTOM (DB)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "09-12-2026",
+          "bench": "CHENNAI",
+          "bench_id": "133568",
+          "pdf_id": "113529",
+          "url": "https://cestat.gov.in/openfilec/133568/113529",
+          "result_type": "supplementary",
+          "uploaded_at": "2026-12-08 17:36:34",
+          "bench_type": "CUSTOM (DB)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
           "text_status": "text_extracted",
           "matches": []
         }
@@ -996,6 +1111,36 @@
           "pages": 3,
           "text_status": "text_extracted",
           "matches": []
+        },
+        {
+          "date": "09-12-2026",
+          "bench": "DELHI",
+          "bench_id": "107079",
+          "pdf_id": "113517",
+          "url": "https://cestat.gov.in/openfilec/107079/113517",
+          "result_type": "supplementary",
+          "uploaded_at": "2026-12-08 15:26:18",
+          "bench_type": "SINGLE MEMBER (SM)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "09-12-2026",
+          "bench": "DELHI",
+          "bench_id": "107079",
+          "pdf_id": "113522",
+          "url": "https://cestat.gov.in/openfilec/107079/113522",
+          "result_type": "supplementary",
+          "uploaded_at": "2026-12-08 16:42:05",
+          "bench_type": "CUSTOM (DB)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
         }
       ],
       "error": ""
@@ -1058,6 +1203,21 @@
           "result_type": "regular",
           "uploaded_at": "2026-12-03 16:52:04",
           "bench_type": "SINGLE MEMBER (SM)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "empty_text_possible_scan",
+          "matches": []
+        },
+        {
+          "date": "09-12-2026",
+          "bench": "KOLKATA",
+          "bench_id": "119315",
+          "pdf_id": "113527",
+          "url": "https://cestat.gov.in/openfilec/119315/113527",
+          "result_type": "supplementary",
+          "uploaded_at": "2026-12-08 17:08:05",
+          "bench_type": "DIVISION BENCH",
           "status": "checked_no_match",
           "error": "",
           "pages": 1,
@@ -2171,6 +2331,21 @@
           "url": "https://cestat.gov.in/openfilec/127482/113449",
           "result_type": "regular",
           "uploaded_at": "2026-12-04 10:23:14",
+          "bench_type": "CENTRAL REGISTRY",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "11-12-2026",
+          "bench": "MUMBAI",
+          "bench_id": "127482",
+          "pdf_id": "113525",
+          "url": "https://cestat.gov.in/openfilec/127482/113525",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-08 17:04:32",
           "bench_type": "CENTRAL REGISTRY",
           "status": "checked_no_match",
           "error": "",
