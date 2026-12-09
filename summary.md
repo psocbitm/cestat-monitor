@@ -1,23 +1,17 @@
 # CESTAT keyword report
 
-**Range:** 08-12-2026 to 14-12-2026
-**Generated:** 08-12-2026 20:56:18 IST
+**Range:** 09-12-2026 to 15-12-2026
+**Generated:** 09-12-2026 07:35:04 IST
 
 ## Summary
 
-- Matching PDFs: **13**
-- PDFs checked: **116**
-- Failed searches: **0**
+- Matching PDFs: **9**
+- PDFs checked: **83**
+- Failed searches: **2**
 - Failed PDFs: **0**
 
 ## Matches
 
-- **08-12-2026 DELHI** (CENTRAL REGISTRY) · PDF [113326](https://cestat.gov.in/openfilec/107079/113326#page=2) · Shree
-  page 2: …DELHI RISHIKA GOYAL ADVOCATE rishikagoyall@outlook.com (E-FILED, PRE-DEPOSIT, COD & OTHERS) 11. 50869/2026 C M/S SHREE KHATU SHYAM IMPEX COMMISSIONER OF CUSTOM
-- **08-12-2026 DELHI** (SERVICE TAX (DB)) · PDF [113378](https://cestat.gov.in/openfilec/107079/113378#page=2) · Shree
-  page 2: …SHARMA COMMISSIONER OF CENTRAL EXCISE & CGST-JODHPUR Bipin Garg & Co./DR bipingarg@bavm.legal 16 ST/50816/2024 SHREE SHYAM GRANITE MADANGANJ COMMISSIONER OF CG
-- **08-12-2026 DELHI** (CUSTOM (DB)) · PDF [113395](https://cestat.gov.in/openfilec/107079/113395#page=2) · ACC Limited
-  page 2: …SHARMA ADV/DR ARUN16719 @GMAIL.COM 21. C/50159/2026 M/S ELENTEC INDIA PVT. LTD PRINCIPAL COMMISSI ONER OF CUSTOMS (A CC IMPORT)-NEW DELHI SIDDHARTH JOSHI, /DR 
 - **09-12-2026 CHANDIGARH** (DIVISION BENCH) · PDF [113526](https://cestat.gov.in/openfilec/104044/113526#page=1) · ACC Limited
   page 1: …RESPONDENT REPRESENTATIVE REMARKS FOR PRONOUNCEMENT 1 E/61379/2019 Office Of The Commissioner, Central Excise,Shimla Ms Acc Ltd Dr/Ip O/R on 18.12.2026 Prepare
 - **09-12-2026 DELHI** (SINGLE MEMBER (SM)) · PDF [113355](https://cestat.gov.in/openfilec/107079/113355#page=1) · Shree
@@ -32,15 +26,18 @@
   page 2: …Venkatachalam S/DR 23 C/40196/2021 P T Ponnaiah COMMISSIONER OF CUSTOMS-Tuticorin Venkatachalam S/DR 24 C/40212/2021 ORIENT COLOR AR T PRINTERS PVT LT D COMMIS
 - **10-12-2026 MUMBAI** (CENTRAL REGISTRY) · PDF [113445](https://cestat.gov.in/openfilec/127482/113445#page=1) · Shree
   page 1: …CUSTOMS-GOA cexgoa@hotmail.com Pulkeshi Gaikwad pulkeshigaikwad95@gmail.co m PD & Misc. 6 Appeal Diary No: 915672024 ST Shree Sairam Construction abhijitberde 
-- **11-12-2026 AHMEDABAD** (CENTRAL REGISTRY) · PDF [113405](https://cestat.gov.in/openfilec/124438/113405#page=2) · Shree
-  page 2: …ASSOCIATES VIPUL.KHANDHAR@GMAIL. COM pre deposit & ors. 18 11448/2026 ST AHMEDABAD-I div7-cgstahdsouth@gov.in M/S SHREE DEVELOPERS NA@NA.COM COD & Ors. 19 1146
 - **11-12-2026 DELHI** (CENTRAL REGISTRY) · PDF [113331](https://cestat.gov.in/openfilec/107079/113331#page=2) · Shree
   page 2: …EXCISE JODHPUR OM.P. AGARWAL & CO, C.A caopagrwal@gmail.com (E-FILED, PROOF OF RECEIPT) 10. 52155/2026 ST M/s Shree Cement Limited COMMISSIONER OF CENTRAL GST 
 - **11-12-2026 MUMBAI** (EXCISE (DB)) · PDF [113428](https://cestat.gov.in/openfilec/127482/113428#page=1) · Shree
   page 1: …CENTRAL EXCISE AND SERVICE TAX-RAIGAD Economic Laws Practices/DR litigation@elp-in.com E/86224/2015 7 E/85524/2016 SHREE BHAGAWATI TEXTILE MILLS COMMISSIONER O
 
+## Failures
+
+- **11-12-2026 AHMEDABAD** (search): Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x704ec43dfe90>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
+- **13-12-2026 KOLKATA** (search): Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x704ec3d45ac0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
+
 **Keywords:** ACC Limited, Ambuja, Orient, Penna, Shree, DGTR, Anti-dumping, CVD, GMR
 **Exclusions:** ACC IMPORT, ACC EXPORT, CC ACC, CUSTOMS ACC, AIR CARGO COMPLEX
-**Suppressed noisy hits:** 20 (ACC Limited (near ACC IMPORT): 8, ACC Limited (near ACC EXPORT): 4, ACC Limited (near CC ACC): 4, ACC Limited (near CUSTOMS ACC): 4)
+**Suppressed noisy hits:** 16 (ACC Limited (near ACC IMPORT): 6, ACC Limited (near ACC EXPORT): 4, ACC Limited (near CUSTOMS ACC): 4, ACC Limited (near CC ACC): 2)
 **Full report:** https://psocbitm.github.io/cestat-monitor/
-**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/48085122936
+**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/48204441874
