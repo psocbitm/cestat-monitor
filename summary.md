@@ -1,12 +1,12 @@
 # CESTAT keyword report
 
 **Range:** 09-12-2026 to 15-12-2026
-**Generated:** 09-12-2026 07:35:04 IST
+**Generated:** 09-12-2026 23:22:24 IST
 
 ## Summary
 
-- Matching PDFs: **9**
-- PDFs checked: **83**
+- Matching PDFs: **8**
+- PDFs checked: **85**
 - Failed searches: **2**
 - Failed PDFs: **0**
 
@@ -26,18 +26,16 @@
   page 2: …Venkatachalam S/DR 23 C/40196/2021 P T Ponnaiah COMMISSIONER OF CUSTOMS-Tuticorin Venkatachalam S/DR 24 C/40212/2021 ORIENT COLOR AR T PRINTERS PVT LT D COMMIS
 - **10-12-2026 MUMBAI** (CENTRAL REGISTRY) · PDF [113445](https://cestat.gov.in/openfilec/127482/113445#page=1) · Shree
   page 1: …CUSTOMS-GOA cexgoa@hotmail.com Pulkeshi Gaikwad pulkeshigaikwad95@gmail.co m PD & Misc. 6 Appeal Diary No: 915672024 ST Shree Sairam Construction abhijitberde 
-- **11-12-2026 DELHI** (CENTRAL REGISTRY) · PDF [113331](https://cestat.gov.in/openfilec/107079/113331#page=2) · Shree
-  page 2: …EXCISE JODHPUR OM.P. AGARWAL & CO, C.A caopagrwal@gmail.com (E-FILED, PROOF OF RECEIPT) 10. 52155/2026 ST M/s Shree Cement Limited COMMISSIONER OF CENTRAL GST 
-- **11-12-2026 MUMBAI** (EXCISE (DB)) · PDF [113428](https://cestat.gov.in/openfilec/127482/113428#page=1) · Shree
-  page 1: …CENTRAL EXCISE AND SERVICE TAX-RAIGAD Economic Laws Practices/DR litigation@elp-in.com E/86224/2015 7 E/85524/2016 SHREE BHAGAWATI TEXTILE MILLS COMMISSIONER O
+- **11-12-2026 AHMEDABAD** (CENTRAL REGISTRY) · PDF [113405](https://cestat.gov.in/openfilec/124438/113405#page=2) · Shree
+  page 2: …ASSOCIATES VIPUL.KHANDHAR@GMAIL. COM pre deposit & ors. 18 11448/2026 ST AHMEDABAD-I div7-cgstahdsouth@gov.in M/S SHREE DEVELOPERS NA@NA.COM COD & Ors. 19 1146
 
 ## Failures
 
-- **11-12-2026 AHMEDABAD** (search): Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x704ec43dfe90>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
-- **13-12-2026 KOLKATA** (search): Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x704ec3d45ac0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
+- **11-12-2026 DELHI** (search): Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x706a511b5280>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
+- **11-12-2026 MUMBAI** (search): Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x706a511b69c0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
 
 **Keywords:** ACC Limited, Ambuja, Orient, Penna, Shree, DGTR, Anti-dumping, CVD, GMR
 **Exclusions:** ACC IMPORT, ACC EXPORT, CC ACC, CUSTOMS ACC, AIR CARGO COMPLEX
-**Suppressed noisy hits:** 16 (ACC Limited (near ACC IMPORT): 6, ACC Limited (near ACC EXPORT): 4, ACC Limited (near CUSTOMS ACC): 4, ACC Limited (near CC ACC): 2)
+**Suppressed noisy hits:** 8 (ACC Limited (near CUSTOMS ACC): 4, ACC Limited (near ACC IMPORT): 2, ACC Limited (near CC ACC): 2)
 **Full report:** https://psocbitm.github.io/cestat-monitor/
-**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/48204441874
+**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/48357980426
