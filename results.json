@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T01:01:49+05:30",
+  "generated_at": "2026-12-11T14:41:28+05:30",
   "start_date": "11-12-2026",
   "end_date": "17-12-2026",
   "days": 7,
@@ -22,9 +22,10 @@
     "AIR CARGO COMPLEX"
   ],
   "suppressions": {
-    "ACC Limited (near ACC EXPORT)": 4,
-    "ACC Limited (near ACC IMPORT)": 34,
-    "ACC Limited (near CUSTOMS ACC)": 4
+    "ACC Limited (near ACC IMPORT)": 32,
+    "ACC Limited (near CUSTOMS ACC)": 2,
+    "ACC Limited (near Air Cargo)": 2,
+    "ACC Limited (near ACC EXPORT)": 4
   },
   "benches": [
     {
@@ -486,10 +487,10 @@
           "result_type": "regular",
           "uploaded_at": "2026-12-03 16:59:09",
           "bench_type": "DIVISION BENCH",
-          "status": "failed",
-          "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /openfilec/119315/113393 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7c9c10f4fb90>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))",
-          "pages": 0,
-          "text_status": "not_processed",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 2,
+          "text_status": "empty_text_possible_scan",
           "matches": []
         }
       ],
@@ -672,9 +673,9 @@
         "value": "136507",
         "name": "HYDERABAD"
       },
-      "status": "success_empty",
+      "status": "failed",
       "pdfs": [],
-      "error": ""
+      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7643a6c157f0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
     },
     {
       "requested_date": "12-12-2026",
@@ -702,9 +703,9 @@
         "value": "124438",
         "name": "AHMEDABAD"
       },
-      "status": "failed",
+      "status": "success_empty",
       "pdfs": [],
-      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7c9c111de990>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
+      "error": ""
     },
     {
       "requested_date": "13-12-2026",
@@ -752,9 +753,9 @@
         "value": "107079",
         "name": "DELHI"
       },
-      "status": "success_empty",
+      "status": "failed",
       "pdfs": [],
-      "error": ""
+      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7643a65cbda0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
     },
     {
       "requested_date": "13-12-2026",
@@ -782,9 +783,9 @@
         "value": "127482",
         "name": "MUMBAI"
       },
-      "status": "success_empty",
+      "status": "failed",
       "pdfs": [],
-      "error": ""
+      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7643a65cbe30>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
     },
     {
       "requested_date": "14-12-2026",
@@ -808,6 +809,40 @@
           "pages": 3,
           "text_status": "text_extracted",
           "matches": []
+        },
+        {
+          "date": "14-12-2026",
+          "bench": "AHMEDABAD",
+          "bench_id": "124438",
+          "pdf_id": "113717",
+          "url": "https://cestat.gov.in/openfilec/124438/113717",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-11 11:15:12",
+          "bench_type": "CENTRAL REGISTRY",
+          "status": "matched",
+          "error": "",
+          "pages": 2,
+          "text_status": "text_extracted",
+          "matches": [
+            {
+              "keyword": "Shree",
+              "page": 1,
+              "snippet": "…CENTRAL EXCISE, VADODARA Commr-appl-vad@gov.in HIRAK R SHAH CA advhirakshah@outlook.com COD & ors. 7 11282/2026 ST Shree Ashapura Construction cakbjadejanco1@gmail.com CGST & Central Excise Rajkot commr-cexrajkot@nic.in HIMANSHU P…",
+              "confidence": "standard",
+              "matched_texts": [
+                "Shree"
+              ]
+            },
+            {
+              "keyword": "Shree",
+              "page": 2,
+              "snippet": "13 ST/COD/10547/2026 Appeal D. No. 11532/2026 ST Shree Rang Communication d.movaliya1995@gmail.com The Commissioner, Central GST & Central Excise, Ahmedabad North cexahmed@excise.nic.in…",
+              "confidence": "standard",
+              "matched_texts": [
+                "Shree"
+              ]
+            }
+          ]
         }
       ],
       "error": ""
@@ -1170,8 +1205,24 @@
         "value": "119315",
         "name": "KOLKATA"
       },
-      "status": "success_empty",
-      "pdfs": [],
+      "status": "success_with_links",
+      "pdfs": [
+        {
+          "date": "14-12-2026",
+          "bench": "KOLKATA",
+          "bench_id": "119315",
+          "pdf_id": "113734",
+          "url": "https://cestat.gov.in/openfilec/119315/113734",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-11 11:35:32",
+          "bench_type": "DIVISION BENCH",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "empty_text_possible_scan",
+          "matches": []
+        }
+      ],
       "error": ""
     },
     {
@@ -1270,6 +1321,21 @@
               ]
             }
           ]
+        },
+        {
+          "date": "14-12-2026",
+          "bench": "MUMBAI",
+          "bench_id": "127482",
+          "pdf_id": "113721",
+          "url": "https://cestat.gov.in/openfilec/127482/113721",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-11 11:20:17",
+          "bench_type": "CENTRAL REGISTRY",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 2,
+          "text_status": "text_extracted",
+          "matches": []
         }
       ],
       "error": ""
@@ -1280,25 +1346,9 @@
         "value": "124438",
         "name": "AHMEDABAD"
       },
-      "status": "success_with_links",
-      "pdfs": [
-        {
-          "date": "15-12-2026",
-          "bench": "AHMEDABAD",
-          "bench_id": "124438",
-          "pdf_id": "113695",
-          "url": "https://cestat.gov.in/openfilec/124438/113695",
-          "result_type": "regular",
-          "uploaded_at": "2026-12-10 17:36:19",
-          "bench_type": "DIVISION BENCH",
-          "status": "checked_no_match",
-          "error": "",
-          "pages": 2,
-          "text_status": "text_extracted",
-          "matches": []
-        }
-      ],
-      "error": ""
+      "status": "failed",
+      "pdfs": [],
+      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7643a6905a90>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
     },
     {
       "requested_date": "15-12-2026",
@@ -1332,9 +1382,80 @@
         "value": "129525",
         "name": "BANGALORE"
       },
-      "status": "failed",
-      "pdfs": [],
-      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7c9c1157a0f0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
+      "status": "success_with_links",
+      "pdfs": [
+        {
+          "date": "15-12-2026",
+          "bench": "BANGALORE",
+          "bench_id": "129525",
+          "pdf_id": "113595",
+          "url": "https://cestat.gov.in/openfilec/129525/113595",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-10 14:21:51",
+          "bench_type": "SERVICE TAX (DB)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 3,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "15-12-2026",
+          "bench": "BANGALORE",
+          "bench_id": "129525",
+          "pdf_id": "113601",
+          "url": "https://cestat.gov.in/openfilec/129525/113601",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-10 14:23:27",
+          "bench_type": "CENTRAL REGISTRY",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "15-12-2026",
+          "bench": "BANGALORE",
+          "bench_id": "129525",
+          "pdf_id": "113605",
+          "url": "https://cestat.gov.in/openfilec/129525/113605",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-10 14:27:38",
+          "bench_type": "CUSTOM (DB)",
+          "status": "matched",
+          "error": "",
+          "pages": 5,
+          "text_status": "text_extracted",
+          "matches": [
+            {
+              "keyword": "Shree",
+              "page": 3,
+              "snippet": "…FLOOR, WTC BUILDING, FKCCI COMPLEX, K.G.ROAD, BANGLORE-560009 DIVISION BENCH MATTERS CAUSELIST 16 E/20491/2021 Shree Doodh Ganga Krishna Commissioner Of Central Tax, Belagavi Appeals SUDHEENDRA P. GHALI/DR info@spghalico.com 17…",
+              "confidence": "standard",
+              "matched_texts": [
+                "Shree"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "15-12-2026",
+          "bench": "BANGALORE",
+          "bench_id": "129525",
+          "pdf_id": "113610",
+          "url": "https://cestat.gov.in/openfilec/129525/113610",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-10 14:32:17",
+          "bench_type": "SINGLE MEMBER (SM)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        }
+      ],
+      "error": ""
     },
     {
       "requested_date": "15-12-2026",
@@ -1352,9 +1473,70 @@
         "value": "133568",
         "name": "CHENNAI"
       },
-      "status": "failed",
-      "pdfs": [],
-      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7c9c111df110>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
+      "status": "success_with_links",
+      "pdfs": [
+        {
+          "date": "15-12-2026",
+          "bench": "CHENNAI",
+          "bench_id": "133568",
+          "pdf_id": "113641",
+          "url": "https://cestat.gov.in/openfilec/133568/113641",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-10 16:08:50",
+          "bench_type": "DIVISION BENCH",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "15-12-2026",
+          "bench": "CHENNAI",
+          "bench_id": "133568",
+          "pdf_id": "113673",
+          "url": "https://cestat.gov.in/openfilec/133568/113673",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-10 16:56:02",
+          "bench_type": "CUSTOM (DB)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "15-12-2026",
+          "bench": "CHENNAI",
+          "bench_id": "133568",
+          "pdf_id": "113689",
+          "url": "https://cestat.gov.in/openfilec/133568/113689",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-10 17:34:08",
+          "bench_type": "CENTRAL REGISTRY",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "15-12-2026",
+          "bench": "CHENNAI",
+          "bench_id": "133568",
+          "pdf_id": "113690",
+          "url": "https://cestat.gov.in/openfilec/133568/113690",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-10 17:34:26",
+          "bench_type": "CENTRAL REGISTRY",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        }
+      ],
+      "error": ""
     },
     {
       "requested_date": "15-12-2026",
@@ -1448,6 +1630,21 @@
               ]
             }
           ]
+        },
+        {
+          "date": "15-12-2026",
+          "bench": "DELHI",
+          "bench_id": "107079",
+          "pdf_id": "113732",
+          "url": "https://cestat.gov.in/openfilec/107079/113732",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-11 11:27:21",
+          "bench_type": "EXCISE (DB)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
         }
       ],
       "error": ""
@@ -1503,8 +1700,24 @@
         "value": "119315",
         "name": "KOLKATA"
       },
-      "status": "success_empty",
-      "pdfs": [],
+      "status": "success_with_links",
+      "pdfs": [
+        {
+          "date": "15-12-2026",
+          "bench": "KOLKATA",
+          "bench_id": "119315",
+          "pdf_id": "113735",
+          "url": "https://cestat.gov.in/openfilec/119315/113735",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-11 11:35:48",
+          "bench_type": "DIVISION BENCH",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "empty_text_possible_scan",
+          "matches": []
+        }
+      ],
       "error": ""
     },
     {
@@ -1574,6 +1787,36 @@
           "pages": 2,
           "text_status": "text_extracted",
           "matches": []
+        },
+        {
+          "date": "15-12-2026",
+          "bench": "MUMBAI",
+          "bench_id": "127482",
+          "pdf_id": "113724",
+          "url": "https://cestat.gov.in/openfilec/127482/113724",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-11 11:22:34",
+          "bench_type": "CENTRAL REGISTRY",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "15-12-2026",
+          "bench": "MUMBAI",
+          "bench_id": "127482",
+          "pdf_id": "113725",
+          "url": "https://cestat.gov.in/openfilec/127482/113725",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-11 11:22:58",
+          "bench_type": "CENTRAL REGISTRY",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
         }
       ],
       "error": ""
@@ -1584,53 +1827,9 @@
         "value": "124438",
         "name": "AHMEDABAD"
       },
-      "status": "success_with_links",
-      "pdfs": [
-        {
-          "date": "16-12-2026",
-          "bench": "AHMEDABAD",
-          "bench_id": "124438",
-          "pdf_id": "113696",
-          "url": "https://cestat.gov.in/openfilec/124438/113696",
-          "result_type": "regular",
-          "uploaded_at": "2026-12-10 17:36:42",
-          "bench_type": "DIVISION BENCH",
-          "status": "matched",
-          "error": "",
-          "pages": 3,
-          "text_status": "text_extracted",
-          "matches": [
-            {
-              "keyword": "Ambuja",
-              "page": 1,
-              "snippet": "…of CUSTOMS,Ahmedabad LAKSHMIKUMARAN & SRIDHARAN ADV OCATES/DR cestat.filingahd@laksh misri.com 8 C/11479/2017 Ambuja Cement Ltd Jamnagar(prev) LAKSHMIKUMARAN & SRIDHARAN ADV OCATES/DR cestat.filingahd@laksh misri.com 9 ST/12459/2018 Oil…",
-              "confidence": "high",
-              "matched_texts": [
-                "Ambuja Cement"
-              ]
-            },
-            {
-              "keyword": "Shree",
-              "page": 2,
-              "snippet": "…LIMITED CGST & Central Excise Ah medabad North TR CHADHA AND CO LLP/DR brijeshthakkar@trchadh a.com 21 C/10212/2021 SHREE GANESH ENT ERPRISE Commissioner of CUSTOM S,KANDLA D LEGAL ADVOCAT ES & CONSULTANTS /DR vikas@dlegal.in 22 C/10847/2021…",
-              "confidence": "standard",
-              "matched_texts": [
-                "SHREE"
-              ]
-            },
-            {
-              "keyword": "Shree",
-              "page": 2,
-              "snippet": "…CUSTOM S,KANDLA D LEGAL ADVOCAT ES & CONSULTANTS /DR vikas@dlegal.in 22 C/10847/2021 Commissioner of CUSTOMS,KANDLA SHREE GANESH ENTERPRISE DR/D LEGAL ADVOC ATES & CONSULTAN TS vikas@dlegal.in",
-              "confidence": "standard",
-              "matched_texts": [
-                "SHREE"
-              ]
-            }
-          ]
-        }
-      ],
-      "error": ""
+      "status": "failed",
+      "pdfs": [],
+      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7643a71b69c0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
     },
     {
       "requested_date": "16-12-2026",
@@ -1720,9 +1919,9 @@
         "value": "104044",
         "name": "CHANDIGARH"
       },
-      "status": "success_empty",
+      "status": "failed",
       "pdfs": [],
-      "error": ""
+      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7643a71b5c40>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
     },
     {
       "requested_date": "16-12-2026",
@@ -1791,6 +1990,36 @@
           "pages": 1,
           "text_status": "text_extracted",
           "matches": []
+        },
+        {
+          "date": "16-12-2026",
+          "bench": "CHENNAI",
+          "bench_id": "133568",
+          "pdf_id": "113720",
+          "url": "https://cestat.gov.in/openfilec/133568/113720",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-11 11:19:31",
+          "bench_type": "CST(SM)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "16-12-2026",
+          "bench": "CHENNAI",
+          "bench_id": "133568",
+          "pdf_id": "113722",
+          "url": "https://cestat.gov.in/openfilec/133568/113722",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-11 11:20:30",
+          "bench_type": "CST(DB)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
         }
       ],
       "error": ""
@@ -1812,21 +2041,11 @@
           "result_type": "regular",
           "uploaded_at": "2026-12-10 12:33:42",
           "bench_type": "CUSTOM (DB)",
-          "status": "matched",
-          "error": "",
-          "pages": 5,
-          "text_status": "text_extracted",
-          "matches": [
-            {
-              "keyword": "Shree",
-              "page": 2,
-              "snippet": "…COMMISSIONER OF CUSTOMS PREVENTIVE- JAIPUR JITIN SINGHAL ADV./DR JITIN.SINGHAL@SAGELAWFIRM.IN 18 C/55183/2023 PADAM SHREE MARBLE COMMISSIONER OF CUSTOMS PREVENTIVE- JAIPUR JITIN SINGHAL ADV./DR JITIN.SINGHAL@SAGELAWFIRM.IN",
-              "confidence": "standard",
-              "matched_texts": [
-                "SHREE"
-              ]
-            }
-          ]
+          "status": "failed",
+          "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /openfilec/107079/113580 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7643a6d70590>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))",
+          "pages": 0,
+          "text_status": "not_processed",
+          "matches": []
         },
         {
           "date": "16-12-2026",
@@ -1933,8 +2152,24 @@
         "value": "119315",
         "name": "KOLKATA"
       },
-      "status": "success_empty",
-      "pdfs": [],
+      "status": "success_with_links",
+      "pdfs": [
+        {
+          "date": "16-12-2026",
+          "bench": "KOLKATA",
+          "bench_id": "119315",
+          "pdf_id": "113736",
+          "url": "https://cestat.gov.in/openfilec/119315/113736",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-11 11:36:02",
+          "bench_type": "DIVISION BENCH",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "empty_text_possible_scan",
+          "matches": []
+        }
+      ],
       "error": ""
     },
     {
@@ -1999,6 +2234,55 @@
               ]
             }
           ]
+        },
+        {
+          "date": "16-12-2026",
+          "bench": "MUMBAI",
+          "bench_id": "127482",
+          "pdf_id": "113726",
+          "url": "https://cestat.gov.in/openfilec/127482/113726",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-11 11:24:01",
+          "bench_type": "CENTRAL REGISTRY",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "16-12-2026",
+          "bench": "MUMBAI",
+          "bench_id": "127482",
+          "pdf_id": "113727",
+          "url": "https://cestat.gov.in/openfilec/127482/113727",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-11 11:24:17",
+          "bench_type": "CENTRAL REGISTRY",
+          "status": "matched",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": [
+            {
+              "keyword": "Shree",
+              "page": 1,
+              "snippet": "…SERVICE TAX-THANE SUNIL G KHANDELWAL Misc. 5 Application Diary No: 866632025 In Appeal Diary No: 866322025 ST SHREE VIGNESHWARA CHIT FUND PVT LTD dshettyco@gmail.com Commissioner of Central Excise and Service Tax-PUNE I cex10@nic.in…",
+              "confidence": "standard",
+              "matched_texts": [
+                "SHREE"
+              ]
+            },
+            {
+              "keyword": "Shree",
+              "page": 1,
+              "snippet": "…MUMBAI WEST gstmumbaiwest@gov.i n IP/DR COD 8 Application Diary No: 890112026 In Appeal Diary No: 882442026 ST SHREE GANESH ENTERPRISES vschavan1326@gmail.com Commissioner of Central Excise and Service Tax RAIGAD cexraiga@excise.nic…",
+              "confidence": "standard",
+              "matched_texts": [
+                "SHREE"
+              ]
+            }
+          ]
         }
       ],
       "error": ""
@@ -2053,6 +2337,21 @@
           "status": "checked_no_match",
           "error": "",
           "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "17-12-2026",
+          "bench": "AHMEDABAD",
+          "bench_id": "124438",
+          "pdf_id": "113718",
+          "url": "https://cestat.gov.in/openfilec/124438/113718",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-11 11:15:27",
+          "bench_type": "CENTRAL REGISTRY",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 2,
           "text_status": "text_extracted",
           "matches": []
         }
@@ -2354,10 +2653,10 @@
           "result_type": "regular",
           "uploaded_at": "2026-12-10 15:39:48",
           "bench_type": "DIVISION BENCH",
-          "status": "failed",
-          "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /openfilec/136507/113626 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7c9c10ce7650>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))",
-          "pages": 0,
-          "text_status": "not_processed",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 2,
+          "text_status": "text_extracted",
           "matches": []
         }
       ],
@@ -2369,8 +2668,24 @@
         "value": "119315",
         "name": "KOLKATA"
       },
-      "status": "success_empty",
-      "pdfs": [],
+      "status": "success_with_links",
+      "pdfs": [
+        {
+          "date": "17-12-2026",
+          "bench": "KOLKATA",
+          "bench_id": "119315",
+          "pdf_id": "113737",
+          "url": "https://cestat.gov.in/openfilec/119315/113737",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-11 11:36:16",
+          "bench_type": "DIVISION BENCH",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "empty_text_possible_scan",
+          "matches": []
+        }
+      ],
       "error": ""
     },
     {
@@ -2463,6 +2778,51 @@
           "status": "checked_no_match",
           "error": "",
           "pages": 3,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "17-12-2026",
+          "bench": "MUMBAI",
+          "bench_id": "127482",
+          "pdf_id": "113728",
+          "url": "https://cestat.gov.in/openfilec/127482/113728",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-11 11:25:00",
+          "bench_type": "CENTRAL REGISTRY",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "17-12-2026",
+          "bench": "MUMBAI",
+          "bench_id": "127482",
+          "pdf_id": "113729",
+          "url": "https://cestat.gov.in/openfilec/127482/113729",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-11 11:26:26",
+          "bench_type": "CENTRAL REGISTRY",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "17-12-2026",
+          "bench": "MUMBAI",
+          "bench_id": "127482",
+          "pdf_id": "113730",
+          "url": "https://cestat.gov.in/openfilec/127482/113730",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-11 11:26:46",
+          "bench_type": "CENTRAL REGISTRY",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 2,
           "text_status": "text_extracted",
           "matches": []
         }
