@@ -1,13 +1,13 @@
 # CESTAT keyword report
 
 **Range:** 12-12-2026 to 18-12-2026
-**Generated:** 12-12-2026 01:57:10 IST
+**Generated:** 12-12-2026 13:55:57 IST
 
 ## Summary
 
 - Matching PDFs: **19**
-- PDFs checked: **118**
-- Failed searches: **0**
+- PDFs checked: **106**
+- Failed searches: **3**
 - Failed PDFs: **0**
 
 ## Matches
@@ -51,8 +51,14 @@
 - **18-12-2026 DELHI** (CUSTOM (DB)) · PDF [113582](https://cestat.gov.in/openfilec/107079/113582#page=2) · ACC Limited
   page 2: …ANEJA/DR ANEJAPARAS95@GMAIL. COM 22 C/51527/2025 TRINITY TOUCH PRIVATE LIMITED PRINCIPAL COMMISSI ONER OF CUSTOMS (A CC IMPORT)-NEW DEL HI A K PRASAD AND SURAB
 
+## Failures
+
+- **16-12-2026 CHENNAI** (search): Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x79132f46bf80>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
+- **16-12-2026 HYDERABAD** (search): Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x79132e86e270>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
+- **17-12-2026 DELHI** (search): Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x79132f46b9b0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
+
 **Keywords:** ACC Limited, Ambuja, Orient, Penna, Shree, DGTR, Anti-dumping, CVD, GMR
 **Exclusions:** ACC IMPORT, ACC EXPORT, CC ACC, CUSTOMS ACC, AIR CARGO COMPLEX
-**Suppressed noisy hits:** 72 (ACC Limited (near ACC IMPORT): 66, ACC Limited (near CUSTOMS ACC): 4, ACC Limited (near Air Cargo): 2)
+**Suppressed noisy hits:** 64 (ACC Limited (near ACC IMPORT): 58, ACC Limited (near CUSTOMS ACC): 4, ACC Limited (near Air Cargo): 2)
 **Full report:** https://psocbitm.github.io/cestat-monitor/
-**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/48863486270
+**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/48948794509

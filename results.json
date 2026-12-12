@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T01:57:10+05:30",
+  "generated_at": "2026-12-12T13:55:57+05:30",
   "start_date": "12-12-2026",
   "end_date": "18-12-2026",
   "days": 7,
@@ -22,7 +22,7 @@
     "AIR CARGO COMPLEX"
   ],
   "suppressions": {
-    "ACC Limited (near ACC IMPORT)": 66,
+    "ACC Limited (near ACC IMPORT)": 58,
     "ACC Limited (near CUSTOMS ACC)": 4,
     "ACC Limited (near Air Cargo)": 2
   },
@@ -1462,100 +1462,9 @@
         "value": "133568",
         "name": "CHENNAI"
       },
-      "status": "success_with_links",
-      "pdfs": [
-        {
-          "date": "16-12-2026",
-          "bench": "CHENNAI",
-          "bench_id": "133568",
-          "pdf_id": "113642",
-          "url": "https://cestat.gov.in/openfilec/133568/113642",
-          "result_type": "regular",
-          "uploaded_at": "2026-12-10 16:09:06",
-          "bench_type": "DIVISION BENCH",
-          "status": "checked_no_match",
-          "error": "",
-          "pages": 1,
-          "text_status": "text_extracted",
-          "matches": []
-        },
-        {
-          "date": "16-12-2026",
-          "bench": "CHENNAI",
-          "bench_id": "133568",
-          "pdf_id": "113674",
-          "url": "https://cestat.gov.in/openfilec/133568/113674",
-          "result_type": "regular",
-          "uploaded_at": "2026-12-10 16:56:33",
-          "bench_type": "CUSTOM (DB)",
-          "status": "checked_no_match",
-          "error": "",
-          "pages": 2,
-          "text_status": "text_extracted",
-          "matches": []
-        },
-        {
-          "date": "16-12-2026",
-          "bench": "CHENNAI",
-          "bench_id": "133568",
-          "pdf_id": "113691",
-          "url": "https://cestat.gov.in/openfilec/133568/113691",
-          "result_type": "regular",
-          "uploaded_at": "2026-12-10 17:34:46",
-          "bench_type": "CENTRAL REGISTRY",
-          "status": "checked_no_match",
-          "error": "",
-          "pages": 1,
-          "text_status": "text_extracted",
-          "matches": []
-        },
-        {
-          "date": "16-12-2026",
-          "bench": "CHENNAI",
-          "bench_id": "133568",
-          "pdf_id": "113692",
-          "url": "https://cestat.gov.in/openfilec/133568/113692",
-          "result_type": "regular",
-          "uploaded_at": "2026-12-10 17:35:01",
-          "bench_type": "CENTRAL REGISTRY",
-          "status": "checked_no_match",
-          "error": "",
-          "pages": 1,
-          "text_status": "text_extracted",
-          "matches": []
-        },
-        {
-          "date": "16-12-2026",
-          "bench": "CHENNAI",
-          "bench_id": "133568",
-          "pdf_id": "113720",
-          "url": "https://cestat.gov.in/openfilec/133568/113720",
-          "result_type": "regular",
-          "uploaded_at": "2026-12-11 11:19:31",
-          "bench_type": "CST(SM)",
-          "status": "checked_no_match",
-          "error": "",
-          "pages": 1,
-          "text_status": "text_extracted",
-          "matches": []
-        },
-        {
-          "date": "16-12-2026",
-          "bench": "CHENNAI",
-          "bench_id": "133568",
-          "pdf_id": "113722",
-          "url": "https://cestat.gov.in/openfilec/133568/113722",
-          "result_type": "regular",
-          "uploaded_at": "2026-12-11 11:20:30",
-          "bench_type": "CST(DB)",
-          "status": "checked_no_match",
-          "error": "",
-          "pages": 1,
-          "text_status": "text_extracted",
-          "matches": []
-        }
-      ],
-      "error": ""
+      "status": "failed",
+      "pdfs": [],
+      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x79132f46bf80>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
     },
     {
       "requested_date": "16-12-2026",
@@ -1669,25 +1578,9 @@
         "value": "136507",
         "name": "HYDERABAD"
       },
-      "status": "success_with_links",
-      "pdfs": [
-        {
-          "date": "16-12-2026",
-          "bench": "HYDERABAD",
-          "bench_id": "136507",
-          "pdf_id": "113625",
-          "url": "https://cestat.gov.in/openfilec/136507/113625",
-          "result_type": "regular",
-          "uploaded_at": "2026-12-10 15:39:27",
-          "bench_type": "DIVISION BENCH",
-          "status": "checked_no_match",
-          "error": "",
-          "pages": 2,
-          "text_status": "text_extracted",
-          "matches": []
-        }
-      ],
-      "error": ""
+      "status": "failed",
+      "pdfs": [],
+      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x79132e86e270>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
     },
     {
       "requested_date": "16-12-2026",
@@ -2099,85 +1992,9 @@
         "value": "107079",
         "name": "DELHI"
       },
-      "status": "success_with_links",
-      "pdfs": [
-        {
-          "date": "17-12-2026",
-          "bench": "DELHI",
-          "bench_id": "107079",
-          "pdf_id": "113581",
-          "url": "https://cestat.gov.in/openfilec/107079/113581",
-          "result_type": "regular",
-          "uploaded_at": "2026-12-10 12:34:59",
-          "bench_type": "CUSTOM (DB)",
-          "status": "checked_no_match",
-          "error": "",
-          "pages": 1,
-          "text_status": "text_extracted",
-          "matches": []
-        },
-        {
-          "date": "17-12-2026",
-          "bench": "DELHI",
-          "bench_id": "107079",
-          "pdf_id": "113592",
-          "url": "https://cestat.gov.in/openfilec/107079/113592",
-          "result_type": "regular",
-          "uploaded_at": "2026-12-10 14:08:36",
-          "bench_type": "SINGLE MEMBER (SM)",
-          "status": "checked_no_match",
-          "error": "",
-          "pages": 1,
-          "text_status": "text_extracted",
-          "matches": []
-        },
-        {
-          "date": "17-12-2026",
-          "bench": "DELHI",
-          "bench_id": "107079",
-          "pdf_id": "113617",
-          "url": "https://cestat.gov.in/openfilec/107079/113617",
-          "result_type": "regular",
-          "uploaded_at": "2026-12-10 14:36:33",
-          "bench_type": "CENTRAL REGISTRY",
-          "status": "checked_no_match",
-          "error": "",
-          "pages": 2,
-          "text_status": "text_extracted",
-          "matches": []
-        },
-        {
-          "date": "17-12-2026",
-          "bench": "DELHI",
-          "bench_id": "107079",
-          "pdf_id": "113648",
-          "url": "https://cestat.gov.in/openfilec/107079/113648",
-          "result_type": "regular",
-          "uploaded_at": "2026-12-10 16:14:43",
-          "bench_type": "EXCISE (DB)",
-          "status": "checked_no_match",
-          "error": "",
-          "pages": 1,
-          "text_status": "text_extracted",
-          "matches": []
-        },
-        {
-          "date": "17-12-2026",
-          "bench": "DELHI",
-          "bench_id": "107079",
-          "pdf_id": "113661",
-          "url": "https://cestat.gov.in/openfilec/107079/113661",
-          "result_type": "regular",
-          "uploaded_at": "2026-12-10 16:17:42",
-          "bench_type": "SERVICE TAX (DB)",
-          "status": "checked_no_match",
-          "error": "",
-          "pages": 2,
-          "text_status": "text_extracted",
-          "matches": []
-        }
-      ],
-      "error": ""
+      "status": "failed",
+      "pdfs": [],
+      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x79132f46b9b0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
     },
     {
       "requested_date": "17-12-2026",
