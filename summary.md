@@ -1,27 +1,17 @@
 # CESTAT keyword report
 
-**Range:** 13-12-2026 to 19-12-2026
-**Generated:** 13-12-2026 23:50:28 IST
+**Range:** 15-12-2026 to 21-12-2026
+**Generated:** 15-12-2026 02:03:44 IST
 
 ## Summary
 
-- Matching PDFs: **19**
-- PDFs checked: **118**
-- Failed searches: **0**
+- Matching PDFs: **14**
+- PDFs checked: **96**
+- Failed searches: **2**
 - Failed PDFs: **0**
 
 ## Matches
 
-- **14-12-2026 AHMEDABAD** (CENTRAL REGISTRY) · PDF [113717](https://cestat.gov.in/openfilec/124438/113717#page=1) · Shree
-  page 1: …CENTRAL EXCISE, VADODARA Commr-appl-vad@gov.in HIRAK R SHAH CA advhirakshah@outlook.com COD & ors. 7 11282/2026 ST Shree Ashapura Construction cakbjadejanco1@g
-- **14-12-2026 DELHI** (CUSTOM (DB)) · PDF [113578](https://cestat.gov.in/openfilec/107079/113578#page=2) · ACC Limited, Shree
-  page 2: …- II RENA COLLECTION DR/IP 23 C/51353/2025 COMMISSIONER OF CUSTO MS,COMMISSIONER OF CU STOMS-NHAVA SHEVA - II SHREE SIDDHI VINAYAK TEXTILES DR/IP 24 C/51354/20
-- **14-12-2026 DELHI** (SINGLE MEMBER (SM)) · PDF [113589](https://cestat.gov.in/openfilec/107079/113589#page=1) · ACC Limited
-  page 1: …TKD NEW DELHI LA TAX ASSOCIATES./DR info@gstcustoms.com 5 C/50316/2026 Kailash Chand COMMISSIONER OF CUS TOMS ACC EXPORTS-NE W DELHI REENA RAWAT ADV/DR consult
-- **14-12-2026 MUMBAI** (CUSTOM (DB)) · PDF [113703](https://cestat.gov.in/openfilec/127482/113703#page=1) · Shree
-  page 1: …Flims Pvt Ltd. COMMISSIONER OF CENTRAL EXCISE,MUMBAI-IV JHAMMAN SINGH/DR jhammansingh@hotmail.com 11 C/85453/2017 SHREE CEMENT LTD CC (IMPORT-I ) MUMBAI P.R.As
-- **14-12-2026 MUMBAI** (EXCISE (DB)) · PDF [113708](https://cestat.gov.in/openfilec/127482/113708#page=2) · ACC Limited
-  page 2: …E/86326/2016 ASIAN PAINTS LTD COMMISSIONER CE & ST(LTU) MUMBAI V.Laxmikumaran/DR lsbom@lakshmisri.com 23 E/86391/2016 ACC LTD COMMISSIONER CE & ST(LTU) MUMBAI 
 - **15-12-2026 BANGALORE** (CUSTOM (DB)) · PDF [113605](https://cestat.gov.in/openfilec/129525/113605#page=3) · Shree
   page 3: …FLOOR, WTC BUILDING, FKCCI COMPLEX, K.G.ROAD, BANGLORE-560009 DIVISION BENCH MATTERS CAUSELIST 16 E/20491/2021 Shree Doodh Ganga Krishna Commissioner Of Centra
 - **15-12-2026 DELHI** (SERVICE TAX (DB)) · PDF [113656](https://cestat.gov.in/openfilec/107079/113656#page=2) · Shree
@@ -51,8 +41,13 @@
 - **18-12-2026 DELHI** (CUSTOM (DB)) · PDF [113582](https://cestat.gov.in/openfilec/107079/113582#page=2) · ACC Limited
   page 2: …ANEJA/DR ANEJAPARAS95@GMAIL. COM 22 C/51527/2025 TRINITY TOUCH PRIVATE LIMITED PRINCIPAL COMMISSI ONER OF CUSTOMS (A CC IMPORT)-NEW DEL HI A K PRASAD AND SURAB
 
+## Failures
+
+- **16-12-2026 HYDERABAD** (search): Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x70f3294b8c20>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
+- **17-12-2026 DELHI** (search): Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x70f3294360f0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
+
 **Keywords:** ACC Limited, Ambuja, Orient, Penna, Shree, DGTR, Anti-dumping, CVD, GMR
 **Exclusions:** ACC IMPORT, ACC EXPORT, CC ACC, CUSTOMS ACC, AIR CARGO COMPLEX
-**Suppressed noisy hits:** 72 (ACC Limited (near ACC IMPORT): 66, ACC Limited (near CUSTOMS ACC): 4, ACC Limited (near Air Cargo): 2)
+**Suppressed noisy hits:** 66 (ACC Limited (near ACC IMPORT): 56, ACC Limited (near CUSTOMS ACC): 8, ACC Limited (near Air Cargo): 2)
 **Full report:** https://psocbitm.github.io/cestat-monitor/
-**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/49145104141
+**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/49377473851
