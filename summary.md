@@ -1,13 +1,13 @@
 # CESTAT keyword report
 
 **Range:** 15-12-2026 to 21-12-2026
-**Generated:** 15-12-2026 02:03:44 IST
+**Generated:** 15-12-2026 18:25:18 IST
 
 ## Summary
 
 - Matching PDFs: **14**
-- PDFs checked: **96**
-- Failed searches: **2**
+- PDFs checked: **116**
+- Failed searches: **0**
 - Failed PDFs: **0**
 
 ## Matches
@@ -41,13 +41,8 @@
 - **18-12-2026 DELHI** (CUSTOM (DB)) · PDF [113582](https://cestat.gov.in/openfilec/107079/113582#page=2) · ACC Limited
   page 2: …ANEJA/DR ANEJAPARAS95@GMAIL. COM 22 C/51527/2025 TRINITY TOUCH PRIVATE LIMITED PRINCIPAL COMMISSI ONER OF CUSTOMS (A CC IMPORT)-NEW DEL HI A K PRASAD AND SURAB
 
-## Failures
-
-- **16-12-2026 HYDERABAD** (search): Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x70f3294b8c20>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
-- **17-12-2026 DELHI** (search): Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x70f3294360f0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
-
 **Keywords:** ACC Limited, Ambuja, Orient, Penna, Shree, DGTR, Anti-dumping, CVD, GMR
 **Exclusions:** ACC IMPORT, ACC EXPORT, CC ACC, CUSTOMS ACC, AIR CARGO COMPLEX
-**Suppressed noisy hits:** 66 (ACC Limited (near ACC IMPORT): 56, ACC Limited (near CUSTOMS ACC): 8, ACC Limited (near Air Cargo): 2)
+**Suppressed noisy hits:** 84 (ACC Limited (near ACC IMPORT): 68, ACC Limited (near CUSTOMS ACC): 8, ACC Limited (near ACC EXPORT): 4, ACC Limited (near Air Cargo): 2, Shree (near ACC IMPORT): 2)
 **Full report:** https://psocbitm.github.io/cestat-monitor/
-**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/49377473851
+**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/49536423558
