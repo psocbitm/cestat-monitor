@@ -1,14 +1,14 @@
 # CESTAT keyword report
 
 **Range:** 16-12-2026 to 22-12-2026
-**Generated:** 16-12-2026 13:39:01 IST
+**Generated:** 16-12-2026 20:21:30 IST
 
 ## Summary
 
 - Matching PDFs: **12**
-- PDFs checked: **91**
+- PDFs checked: **101**
 - Failed searches: **0**
-- Failed PDFs: **3**
+- Failed PDFs: **0**
 
 ## Matches
 
@@ -37,14 +37,8 @@
 - **18-12-2026 DELHI** (CUSTOM (DB)) · PDF [113582](https://cestat.gov.in/openfilec/107079/113582#page=2) · ACC Limited
   page 2: …ANEJA/DR ANEJAPARAS95@GMAIL. COM 22 C/51527/2025 TRINITY TOUCH PRIVATE LIMITED PRINCIPAL COMMISSI ONER OF CUSTOMS (A CC IMPORT)-NEW DEL HI A K PRASAD AND SURAB
 
-## Failures
-
-- **16-12-2026 AHMEDABAD** PDF 113802: Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /openfilec/124438/113802 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x79f7a0dd9430>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
-- **16-12-2026 ALLAHABAD** PDF 113668: Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /openfilec/109120/113668 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x79f7a0ddacf0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
-- **17-12-2026 DELHI** PDF 113581: Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /openfilec/107079/113581 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x79f7a0dda4e0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
-
 **Keywords:** ACC Limited, Ambuja, Orient, Penna, Shree, DGTR, Anti-dumping, CVD, GMR
 **Exclusions:** ACC IMPORT, ACC EXPORT, CC ACC, CUSTOMS ACC, AIR CARGO COMPLEX
-**Suppressed noisy hits:** 56 (ACC Limited (near ACC IMPORT): 46, ACC Limited (near ACC EXPORT): 4, ACC Limited (near Air Cargo): 2, ACC Limited (near CUSTOMS ACC): 2, Shree (near ACC IMPORT): 2)
+**Suppressed noisy hits:** 64 (ACC Limited (near ACC IMPORT): 50, ACC Limited (near ACC EXPORT): 8, ACC Limited (near Air Cargo): 2, ACC Limited (near CUSTOMS ACC): 2, Shree (near ACC IMPORT): 2)
 **Full report:** https://psocbitm.github.io/cestat-monitor/
-**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/49743687484
+**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/49822927727
