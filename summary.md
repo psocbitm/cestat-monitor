@@ -1,12 +1,12 @@
 # CESTAT keyword report
 
 **Range:** 16-12-2026 to 22-12-2026
-**Generated:** 16-12-2026 05:47:41 IST
+**Generated:** 16-12-2026 13:39:01 IST
 
 ## Summary
 
-- Matching PDFs: **11**
-- PDFs checked: **85**
+- Matching PDFs: **12**
+- PDFs checked: **91**
 - Failed searches: **0**
 - Failed PDFs: **3**
 
@@ -21,6 +21,8 @@
 - **16-12-2026 MUMBAI** (EXCISE (DB)) · PDF [113710](https://cestat.gov.in/openfilec/127482/113710#page=2) · Shree
   page 2: …COMMISSIONER OF CENTRAL EXCISE AND SERVICE TAX RAIGAD VINAY N ANSURKAR/DR vinayna2047@gmail.com 15 E/86689/2017 SHREE SAI KRUPA ISPAT P LTD COMMISSIONER OF CEN
 - **16-12-2026 MUMBAI** (CENTRAL REGISTRY) · PDF [113727](https://cestat.gov.in/openfilec/127482/113727#page=1) · Shree
+  page 1: …SERVICE TAX-THANE SUNIL G KHANDELWAL Misc. 5 Application Diary No: 866632025 In Appeal Diary No: 866322025 ST SHREE VIGNESHWARA CHIT FUND PVT LTD dshettyco@gma
+- **16-12-2026 MUMBAI** (CENTRAL REGISTRY) · PDF [113817](https://cestat.gov.in/openfilec/127482/113817#page=1) · Shree
   page 1: …SERVICE TAX-THANE SUNIL G KHANDELWAL Misc. 5 Application Diary No: 866632025 In Appeal Diary No: 866322025 ST SHREE VIGNESHWARA CHIT FUND PVT LTD dshettyco@gma
 - **17-12-2026 BANGALORE** (CUSTOM (DB)) · PDF [113607](https://cestat.gov.in/openfilec/129525/113607#page=1) · ACC Limited
   page 1: …of Customs, Cochin-cus M. BALAGOPAL/DR advbalagopal@gmail.com 6 C/20372/2022 Commissioner Of Custom s Airport & Acc, Bangalor e Poppy S Knitwear Pvt Ltd. DR/Sw
@@ -37,12 +39,12 @@
 
 ## Failures
 
-- **16-12-2026 BANGALORE** PDF 113606: Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /openfilec/129525/113606 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x775dee296bd0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
-- **16-12-2026 BANGALORE** PDF 113611: Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /openfilec/129525/113611 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x775dee297980>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
-- **16-12-2026 DELHI** PDF 113591: Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /openfilec/107079/113591 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x775dee295fa0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
+- **16-12-2026 AHMEDABAD** PDF 113802: Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /openfilec/124438/113802 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x79f7a0dd9430>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
+- **16-12-2026 ALLAHABAD** PDF 113668: Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /openfilec/109120/113668 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x79f7a0ddacf0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
+- **17-12-2026 DELHI** PDF 113581: Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /openfilec/107079/113581 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x79f7a0dda4e0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
 
 **Keywords:** ACC Limited, Ambuja, Orient, Penna, Shree, DGTR, Anti-dumping, CVD, GMR
 **Exclusions:** ACC IMPORT, ACC EXPORT, CC ACC, CUSTOMS ACC, AIR CARGO COMPLEX
-**Suppressed noisy hits:** 60 (ACC Limited (near ACC IMPORT): 50, ACC Limited (near ACC EXPORT): 4, ACC Limited (near Air Cargo): 2, ACC Limited (near CUSTOMS ACC): 2, Shree (near ACC IMPORT): 2)
+**Suppressed noisy hits:** 56 (ACC Limited (near ACC IMPORT): 46, ACC Limited (near ACC EXPORT): 4, ACC Limited (near Air Cargo): 2, ACC Limited (near CUSTOMS ACC): 2, Shree (near ACC IMPORT): 2)
 **Full report:** https://psocbitm.github.io/cestat-monitor/
-**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/49675361587
+**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/49743687484
