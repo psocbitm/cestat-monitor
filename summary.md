@@ -1,23 +1,17 @@
 # CESTAT keyword report
 
-**Range:** 15-12-2026 to 21-12-2026
-**Generated:** 15-12-2026 18:25:18 IST
+**Range:** 16-12-2026 to 22-12-2026
+**Generated:** 16-12-2026 05:47:41 IST
 
 ## Summary
 
-- Matching PDFs: **14**
-- PDFs checked: **116**
+- Matching PDFs: **11**
+- PDFs checked: **85**
 - Failed searches: **0**
-- Failed PDFs: **0**
+- Failed PDFs: **3**
 
 ## Matches
 
-- **15-12-2026 BANGALORE** (CUSTOM (DB)) · PDF [113605](https://cestat.gov.in/openfilec/129525/113605#page=3) · Shree
-  page 3: …FLOOR, WTC BUILDING, FKCCI COMPLEX, K.G.ROAD, BANGLORE-560009 DIVISION BENCH MATTERS CAUSELIST 16 E/20491/2021 Shree Doodh Ganga Krishna Commissioner Of Centra
-- **15-12-2026 DELHI** (SERVICE TAX (DB)) · PDF [113656](https://cestat.gov.in/openfilec/107079/113656#page=2) · Shree
-  page 2: …LTD Commissioner of Central Excise and Service Tax,jaipur BAVM LEGAL/DR bipingarg@bavm.legal 16 ST/55189/2023 SHREE MOHAN INDUSTRIES COMMISSIONER OF CENTRAL EX
-- **15-12-2026 HYDERABAD** (DIVISION BENCH) · PDF [113624](https://cestat.gov.in/openfilec/136507/113624#page=1) · GMR, Shree
-  page 1: …hari@agol.in STAY MATTERS 3 E/Stay/30382/2026 E/30761/2024 The Commissioner of Central Tax Tirupati - CGST M/s. Shree Radha Krishna Alloys (P) Ltd DR/P.V.B. CH
 - **16-12-2026 AHMEDABAD** (DIVISION BENCH) · PDF [113696](https://cestat.gov.in/openfilec/124438/113696#page=1) · Ambuja, Shree
   page 1: …of CUSTOMS,Ahmedabad LAKSHMIKUMARAN & SRIDHARAN ADV OCATES/DR cestat.filingahd@laksh misri.com 8 C/11479/2017 Ambuja Cement Ltd Jamnagar(prev) LAKSHMIKUMARAN &
 - **16-12-2026 DELHI** (CUSTOM (DB)) · PDF [113580](https://cestat.gov.in/openfilec/107079/113580#page=2) · Shree
@@ -41,8 +35,14 @@
 - **18-12-2026 DELHI** (CUSTOM (DB)) · PDF [113582](https://cestat.gov.in/openfilec/107079/113582#page=2) · ACC Limited
   page 2: …ANEJA/DR ANEJAPARAS95@GMAIL. COM 22 C/51527/2025 TRINITY TOUCH PRIVATE LIMITED PRINCIPAL COMMISSI ONER OF CUSTOMS (A CC IMPORT)-NEW DEL HI A K PRASAD AND SURAB
 
+## Failures
+
+- **16-12-2026 BANGALORE** PDF 113606: Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /openfilec/129525/113606 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x775dee296bd0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
+- **16-12-2026 BANGALORE** PDF 113611: Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /openfilec/129525/113611 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x775dee297980>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
+- **16-12-2026 DELHI** PDF 113591: Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /openfilec/107079/113591 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x775dee295fa0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
+
 **Keywords:** ACC Limited, Ambuja, Orient, Penna, Shree, DGTR, Anti-dumping, CVD, GMR
 **Exclusions:** ACC IMPORT, ACC EXPORT, CC ACC, CUSTOMS ACC, AIR CARGO COMPLEX
-**Suppressed noisy hits:** 84 (ACC Limited (near ACC IMPORT): 68, ACC Limited (near CUSTOMS ACC): 8, ACC Limited (near ACC EXPORT): 4, ACC Limited (near Air Cargo): 2, Shree (near ACC IMPORT): 2)
+**Suppressed noisy hits:** 60 (ACC Limited (near ACC IMPORT): 50, ACC Limited (near ACC EXPORT): 4, ACC Limited (near Air Cargo): 2, ACC Limited (near CUSTOMS ACC): 2, Shree (near ACC IMPORT): 2)
 **Full report:** https://psocbitm.github.io/cestat-monitor/
-**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/49536423558
+**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/49675361587
