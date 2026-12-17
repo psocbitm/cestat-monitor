@@ -1,14 +1,14 @@
 # CESTAT keyword report
 
 **Range:** 17-12-2026 to 23-12-2026
-**Generated:** 17-12-2026 04:52:08 IST
+**Generated:** 17-12-2026 16:33:07 IST
 
 ## Summary
 
-- Matching PDFs: **6**
-- PDFs checked: **62**
-- Failed searches: **2**
-- Failed PDFs: **2**
+- Matching PDFs: **10**
+- PDFs checked: **86**
+- Failed searches: **1**
+- Failed PDFs: **3**
 
 ## Matches
 
@@ -24,16 +24,24 @@
   page 3: …ADVOCATE/DR babyantony64@gmail.com 19 C/20750/2023 S A Electroquip Private Ltd Commissioner Of Customs Airport & Acc, Bangalore G.B.ESWARAPPA/DR meruconsultant
 - **18-12-2026 DELHI** (CUSTOM (DB)) · PDF [113582](https://cestat.gov.in/openfilec/107079/113582#page=2) · ACC Limited
   page 2: …ANEJA/DR ANEJAPARAS95@GMAIL. COM 22 C/51527/2025 TRINITY TOUCH PRIVATE LIMITED PRINCIPAL COMMISSI ONER OF CUSTOMS (A CC IMPORT)-NEW DEL HI A K PRASAD AND SURAB
+- **21-12-2026 CHENNAI** (CUSTOM (DB)) · PDF [113875](https://cestat.gov.in/openfilec/133568/113875#page=1) · ACC Limited
+  page 1: …Sethuraman/DR tita@tita.net.in 17 C/41443/2018 P R Mohana Krishna Ra o MD SRS Shipping Pvt Ltd Commissioner of Customs Se a,CC SEA Ch - IV Dr C Manickam/DR MMT
+- **21-12-2026 DELHI** (SERVICE TAX (DB)) · PDF [113884](https://cestat.gov.in/openfilec/107079/113884#page=1) · Shree
+  page 1: …EXCISE & CGST-UDAIPUR LAKSHMIKUMARAN & SRIDHARAN, ADV.- Delhi/DR cestat.filing@lakshmisri.c om 8 ST/51069/2022 JAI SHREE NATH JI LOGISTICS IND IA COMMISSIONER,
+- **22-12-2026 DELHI** (SERVICE TAX (DB)) · PDF [113885](https://cestat.gov.in/openfilec/107079/113885#page=1) · GMR
+  page 1: …COMMISSIONER CENTRAL EXCISE & CGST-JABALPUR Akshat Shrivastava & Abhijeet Srivastava,Adv/DR 5 ST/51828/2021 JSW GMR CRICKET PVT LTD PRINCIPAL COMMISSIONER, CEN
+- **23-12-2026 DELHI** (CENTRAL REGISTRY) · PDF [113891](https://cestat.gov.in/openfilec/107079/113891#page=1) · Shree
+  page 1: …C.C.E. DELHI II ABHAS MISHRA ADVOCATE consultakmishra@gmail.com (E-FILLD, COD IS REQUIRED IN ROM) 2. 51015/2025 C SHREE GANESH ENTERPRISES COMMISSIONER OF CUST
 
 ## Failures
 
-- **18-12-2026 BANGALORE** PDF 113613: Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /openfilec/129525/113613 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x77ff0bea75c0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
-- **18-12-2026 HYDERABAD** (search): Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x77ff0c1eb590>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
-- **18-12-2026 KOLKATA** PDF 113738: Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /openfilec/119315/113738 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x77ff0bea5160>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
-- **19-12-2026 DELHI** (search): Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x77ff0bb00710>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
+- **18-12-2026 ALLAHABAD** PDF 113670: Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /openfilec/109120/113670 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x794c8ffee0f0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
+- **18-12-2026 KOLKATA** PDF 113738: Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /openfilec/119315/113738 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x794c8ffecda0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
+- **19-12-2026 DELHI** (search): Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x794c8fa01550>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
+- **22-12-2026 DELHI** PDF 113872: Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /openfilec/107079/113872 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x794c8ffee6f0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
 
 **Keywords:** ACC Limited, Ambuja, Orient, Penna, Shree, DGTR, Anti-dumping, CVD, GMR
 **Exclusions:** ACC IMPORT, ACC EXPORT, CC ACC, CUSTOMS ACC, AIR CARGO COMPLEX
-**Suppressed noisy hits:** 50 (ACC Limited (near ACC IMPORT): 44, ACC Limited (near ACC EXPORT): 4, ACC Limited (near Air Cargo): 2)
+**Suppressed noisy hits:** 58 (ACC Limited (near ACC IMPORT): 48, ACC Limited (near ACC EXPORT): 4, ACC Limited (near CUSTOMS ACC): 4, ACC Limited (near Air Cargo): 2)
 **Full report:** https://psocbitm.github.io/cestat-monitor/
-**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/49923784877
+**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/50029422179
