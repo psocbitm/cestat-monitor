@@ -1,13 +1,13 @@
 # CESTAT keyword report
 
-**Range:** 20-12-2026 to 26-12-2026
-**Generated:** 20-12-2026 15:15:53 IST
+**Range:** 21-12-2026 to 27-12-2026
+**Generated:** 21-12-2026 01:34:12 IST
 
 ## Summary
 
-- Matching PDFs: **7**
-- PDFs checked: **67**
-- Failed searches: **0**
+- Matching PDFs: **6**
+- PDFs checked: **61**
+- Failed searches: **1**
 - Failed PDFs: **0**
 
 ## Matches
@@ -24,11 +24,13 @@
   page 1: …MMTC LTD VISAKHAPATNAM-CUS Lakshmikumaran & Sridhar an, Hyd/DR cestat.filinghyd@lakshmisri .com 3 ST/20007/2014 Gmr Chattisgarh Energy Ltd VISAKHAPATNAM-CUS No
 - **22-12-2026 DELHI** (SERVICE TAX (DB)) · PDF [113885](https://cestat.gov.in/openfilec/107079/113885#page=1) · GMR
   page 1: …COMMISSIONER CENTRAL EXCISE & CGST-JABALPUR Akshat Shrivastava & Abhijeet Srivastava,Adv/DR 5 ST/51828/2021 JSW GMR CRICKET PVT LTD PRINCIPAL COMMISSIONER, CEN
-- **23-12-2026 DELHI** (CENTRAL REGISTRY) · PDF [113891](https://cestat.gov.in/openfilec/107079/113891#page=1) · Shree
-  page 1: …C.C.E. DELHI II ABHAS MISHRA ADVOCATE consultakmishra@gmail.com (E-FILLD, COD IS REQUIRED IN ROM) 2. 51015/2025 C SHREE GANESH ENTERPRISES COMMISSIONER OF CUST
+
+## Failures
+
+- **23-12-2026 DELHI** (search): Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7fb9f5250f50>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
 
 **Keywords:** ACC Limited, Ambuja, Orient, Penna, Shree, DGTR, Anti-dumping, CVD, GMR
 **Exclusions:** ACC IMPORT, ACC EXPORT, CC ACC, CUSTOMS ACC, AIR CARGO COMPLEX
-**Suppressed noisy hits:** 22 (ACC Limited (near ACC IMPORT): 14, ACC Limited (near CUSTOMS ACC): 8)
+**Suppressed noisy hits:** 20 (ACC Limited (near ACC IMPORT): 12, ACC Limited (near CUSTOMS ACC): 8)
 **Full report:** https://psocbitm.github.io/cestat-monitor/
-**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/50608604371
+**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/50669620595
