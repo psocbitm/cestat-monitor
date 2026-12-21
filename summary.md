@@ -1,27 +1,17 @@
 # CESTAT keyword report
 
-**Range:** 21-12-2026 to 27-12-2026
-**Generated:** 21-12-2026 16:37:56 IST
+**Range:** 22-12-2026 to 28-12-2026
+**Generated:** 22-12-2026 04:37:48 IST
 
 ## Summary
 
-- Matching PDFs: **7**
-- PDFs checked: **77**
+- Matching PDFs: **2**
+- PDFs checked: **62**
 - Failed searches: **0**
 - Failed PDFs: **0**
 
 ## Matches
 
-- **21-12-2026 CHENNAI** (CUSTOM (DB)) · PDF [113875](https://cestat.gov.in/openfilec/133568/113875#page=1) · ACC Limited
-  page 1: …Sethuraman/DR tita@tita.net.in 17 C/41443/2018 P R Mohana Krishna Ra o MD SRS Shipping Pvt Ltd Commissioner of Customs Se a,CC SEA Ch - IV Dr C Manickam/DR MMT
-- **21-12-2026 CHENNAI** (CENTRAL REGISTRY) · PDF [113916](https://cestat.gov.in/openfilec/133568/113916#page=1) · Shree
-  page 1: …Customs, Chennai IV commr4-cuschn@gov.in K M SURESH CHANDRAN ADV sureshchandrankm@gmail.com COD 4 40928/2026 C M/s Shree Ambica Touch shreeambicatouch@gmail.co
-- **21-12-2026 DELHI** (SERVICE TAX (DB)) · PDF [113884](https://cestat.gov.in/openfilec/107079/113884#page=1) · Shree
-  page 1: …EXCISE & CGST-UDAIPUR LAKSHMIKUMARAN & SRIDHARAN, ADV.- Delhi/DR cestat.filing@lakshmisri.c om 8 ST/51069/2022 JAI SHREE NATH JI LOGISTICS IND IA COMMISSIONER,
-- **21-12-2026 DELHI** (CUSTOM (DB)) · PDF [113893](https://cestat.gov.in/openfilec/107079/113893#page=3) · ACC Limited
-  page 3: …NEW DELHI - 110066 CUSTOMS DIVISION BENCH MATTERS CAUSELIST 20 C/51707/2025 PRINCIPAL COMMISSI ONER OF CUSTOMS (A CC IMPORT)-NEW DEL HI M/S SICPA INDIA P RIVAT
-- **21-12-2026 HYDERABAD** (DIVISION BENCH) · PDF [113898](https://cestat.gov.in/openfilec/136507/113898#page=1) · GMR
-  page 1: …MMTC LTD VISAKHAPATNAM-CUS Lakshmikumaran & Sridhar an, Hyd/DR cestat.filinghyd@lakshmisri .com 3 ST/20007/2014 Gmr Chattisgarh Energy Ltd VISAKHAPATNAM-CUS No
 - **22-12-2026 DELHI** (SERVICE TAX (DB)) · PDF [113885](https://cestat.gov.in/openfilec/107079/113885#page=1) · GMR
   page 1: …COMMISSIONER CENTRAL EXCISE & CGST-JABALPUR Akshat Shrivastava & Abhijeet Srivastava,Adv/DR 5 ST/51828/2021 JSW GMR CRICKET PVT LTD PRINCIPAL COMMISSIONER, CEN
 - **23-12-2026 DELHI** (CENTRAL REGISTRY) · PDF [113891](https://cestat.gov.in/openfilec/107079/113891#page=1) · Shree
@@ -29,6 +19,6 @@
 
 **Keywords:** ACC Limited, Ambuja, Orient, Penna, Shree, DGTR, Anti-dumping, CVD, GMR
 **Exclusions:** ACC IMPORT, ACC EXPORT, CC ACC, CUSTOMS ACC, AIR CARGO COMPLEX
-**Suppressed noisy hits:** 22 (ACC Limited (near ACC IMPORT): 14, ACC Limited (near CUSTOMS ACC): 8)
+**Suppressed noisy hits:** 10 (ACC Limited (near ACC IMPORT): 8, ACC Limited (near CUSTOMS ACC): 2)
 **Full report:** https://psocbitm.github.io/cestat-monitor/
-**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/50785597700
+**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/50917041454
