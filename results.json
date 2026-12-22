@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T04:37:48+05:30",
+  "generated_at": "2026-12-22T16:28:46+05:30",
   "start_date": "22-12-2026",
   "end_date": "28-12-2026",
   "days": 7,
@@ -333,6 +333,21 @@
           "url": "https://cestat.gov.in/openfilec/133568/114009",
           "result_type": "supplementary",
           "uploaded_at": "2026-12-21 17:57:14",
+          "bench_type": "DIVISION BENCH",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "22-12-2026",
+          "bench": "CHENNAI",
+          "bench_id": "133568",
+          "pdf_id": "114019",
+          "url": "https://cestat.gov.in/openfilec/133568/114019",
+          "result_type": "supplementary",
+          "uploaded_at": "2026-12-22 11:34:25",
           "bench_type": "DIVISION BENCH",
           "status": "checked_no_match",
           "error": "",
@@ -899,6 +914,21 @@
           "pages": 3,
           "text_status": "text_extracted",
           "matches": []
+        },
+        {
+          "date": "23-12-2026",
+          "bench": "HYDERABAD",
+          "bench_id": "136507",
+          "pdf_id": "114035",
+          "url": "https://cestat.gov.in/openfilec/136507/114035",
+          "result_type": "supplementary",
+          "uploaded_at": "2026-12-22 15:45:41",
+          "bench_type": "DIVISION BENCH",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
         }
       ],
       "error": ""
@@ -1150,6 +1180,21 @@
           "result_type": "supplementary",
           "uploaded_at": "2026-12-21 15:53:41",
           "bench_type": "SERVICE TAX (DB)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "24-12-2026",
+          "bench": "CHENNAI",
+          "bench_id": "133568",
+          "pdf_id": "114026",
+          "url": "https://cestat.gov.in/openfilec/133568/114026",
+          "result_type": "supplementary",
+          "uploaded_at": "2026-12-22 12:48:47",
+          "bench_type": "DIVISION BENCH",
           "status": "checked_no_match",
           "error": "",
           "pages": 1,
