@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:27:26+05:30",
+  "generated_at": "2026-12-23T16:23:16+05:30",
   "start_date": "23-12-2026",
   "end_date": "29-12-2026",
   "days": 7,
@@ -731,6 +731,21 @@
           "pages": 1,
           "text_status": "text_extracted",
           "matches": []
+        },
+        {
+          "date": "24-12-2026",
+          "bench": "CHENNAI",
+          "bench_id": "133568",
+          "pdf_id": "114050",
+          "url": "https://cestat.gov.in/openfilec/133568/114050",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-23 14:23:53",
+          "bench_type": "CENTRAL REGISTRY",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
         }
       ],
       "error": ""
@@ -980,9 +995,9 @@
         "value": "124438",
         "name": "AHMEDABAD"
       },
-      "status": "failed",
+      "status": "success_empty",
       "pdfs": [],
-      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7f3783a258b0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
+      "error": ""
     },
     {
       "requested_date": "26-12-2026",
@@ -1010,9 +1025,9 @@
         "value": "104044",
         "name": "CHANDIGARH"
       },
-      "status": "failed",
+      "status": "success_empty",
       "pdfs": [],
-      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7f3783c081d0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
+      "error": ""
     },
     {
       "requested_date": "26-12-2026",
@@ -1060,9 +1075,9 @@
         "value": "127482",
         "name": "MUMBAI"
       },
-      "status": "failed",
+      "status": "success_empty",
       "pdfs": [],
-      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7f3783cbce00>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
+      "error": ""
     },
     {
       "requested_date": "27-12-2026",
@@ -1170,9 +1185,9 @@
         "value": "109120",
         "name": "ALLAHABAD"
       },
-      "status": "failed",
+      "status": "success_empty",
       "pdfs": [],
-      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7f3783f578c0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
+      "error": ""
     },
     {
       "requested_date": "28-12-2026",
@@ -1180,9 +1195,9 @@
         "value": "129525",
         "name": "BANGALORE"
       },
-      "status": "failed",
+      "status": "success_empty",
       "pdfs": [],
-      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7f3783f54d70>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
+      "error": ""
     },
     {
       "requested_date": "28-12-2026",
@@ -1230,9 +1245,9 @@
         "value": "119315",
         "name": "KOLKATA"
       },
-      "status": "failed",
+      "status": "success_empty",
       "pdfs": [],
-      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7f3784095d30>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
+      "error": ""
     },
     {
       "requested_date": "28-12-2026",
