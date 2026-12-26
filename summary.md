@@ -1,7 +1,7 @@
 # CESTAT keyword report
 
-**Range:** 26-12-2026 to 01-01-2027
-**Generated:** 26-12-2026 16:00:40 IST
+**Range:** 27-12-2026 to 02-01-2027
+**Generated:** 27-12-2026 01:07:03 IST
 
 ## Summary
 
@@ -17,4 +17,4 @@ No keyword matches in this run.
 **Keywords:** ACC Limited, Ambuja, Orient, Penna, Shree, DGTR, Anti-dumping, CVD, GMR
 **Exclusions:** ACC IMPORT, ACC EXPORT, CC ACC, CUSTOMS ACC, AIR CARGO COMPLEX
 **Full report:** https://psocbitm.github.io/cestat-monitor/
-**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/51934635537
+**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/51997775596
