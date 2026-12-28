@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T01:44:37+05:30",
+  "generated_at": "2026-12-28T17:51:49+05:30",
   "start_date": "28-12-2026",
   "end_date": "03-01-2027",
   "days": 7,
@@ -247,9 +247,9 @@
         "value": "124438",
         "name": "AHMEDABAD"
       },
-      "status": "success_empty",
+      "status": "failed",
       "pdfs": [],
-      "error": ""
+      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7f68eb9d4230>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
     },
     {
       "requested_date": "30-12-2026",
@@ -277,9 +277,9 @@
         "value": "104044",
         "name": "CHANDIGARH"
       },
-      "status": "success_empty",
+      "status": "failed",
       "pdfs": [],
-      "error": ""
+      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7f68eba13890>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
     },
     {
       "requested_date": "30-12-2026",
@@ -327,9 +327,9 @@
         "value": "127482",
         "name": "MUMBAI"
       },
-      "status": "success_empty",
+      "status": "failed",
       "pdfs": [],
-      "error": ""
+      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7f68ec2c8c80>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
     },
     {
       "requested_date": "31-12-2026",
