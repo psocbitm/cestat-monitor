@@ -1,13 +1,13 @@
 # CESTAT keyword report
 
-**Range:** 31-12-2026 to 06-01-2027
-**Generated:** 31-12-2026 17:59:24 IST
+**Range:** 01-01-2027 to 07-01-2027
+**Generated:** 01-01-2027 03:07:50 IST
 
 ## Summary
 
 - Matching PDFs: **5**
-- PDFs checked: **62**
-- Failed searches: **6**
+- PDFs checked: **94**
+- Failed searches: **0**
 - Failed PDFs: **0**
 
 ## Matches
@@ -23,17 +23,8 @@
 - **06-01-2027 MUMBAI** (EXCISE (DB)) · PDF [114205](https://cestat.gov.in/openfilec/127482/114205#page=1) · Ambuja, Shree
   page 1: …Mumbai/DR mumbaicourtemail@trilegal .com 2 E/87165/2016 COMMISSIONER OF CUSTOMS CENTRAL EXCISE & SERVICE TAX - GOA SHREE BALAJI ROLLINGS P LTD DR/C.S.BIRADAR c
 
-## Failures
-
-- **03-01-2027 BANGALORE** (search): Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7fef6f352570>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
-- **03-01-2027 CHENNAI** (search): Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7fef6eab6810>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
-- **03-01-2027 KOLKATA** (search): Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7fef6f353170>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
-- **05-01-2027 KOLKATA** (search): Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7fef6ef20da0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
-- **06-01-2027 ALLAHABAD** (search): Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7fef6ec1dac0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
-- **06-01-2027 KOLKATA** (search): Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7fef6f025fa0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
-
 **Keywords:** ACC Limited, Ambuja, Orient, Penna, Shree, DGTR, Anti-dumping, CVD, GMR
 **Exclusions:** ACC IMPORT, ACC EXPORT, CC ACC, CUSTOMS ACC, AIR CARGO COMPLEX
-**Suppressed noisy hits:** 86 (ACC Limited (near ACC IMPORT): 76, ACC Limited (near CUSTOMS ACC): 6, ACC Limited (near CC ACC): 4)
+**Suppressed noisy hits:** 96 (ACC Limited (near ACC IMPORT): 84, ACC Limited (near CC ACC): 6, ACC Limited (near CUSTOMS ACC): 6)
 **Full report:** https://psocbitm.github.io/cestat-monitor/
-**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/52955833870
+**Workflow run:** https://github.com/psocbitm/cestat-monitor/actions/runs/53041256202
