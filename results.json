@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T03:07:50+05:30",
+  "generated_at": "2027-01-01T17:54:48+05:30",
   "start_date": "01-01-2027",
   "end_date": "07-01-2027",
   "days": 7,
@@ -22,8 +22,8 @@
     "AIR CARGO COMPLEX"
   ],
   "suppressions": {
-    "ACC Limited (near ACC IMPORT)": 84,
     "ACC Limited (near CUSTOMS ACC)": 6,
+    "ACC Limited (near ACC IMPORT)": 18,
     "ACC Limited (near CC ACC)": 6
   },
   "benches": [
@@ -341,8 +341,24 @@
         "value": "124438",
         "name": "AHMEDABAD"
       },
-      "status": "success_empty",
-      "pdfs": [],
+      "status": "success_with_links",
+      "pdfs": [
+        {
+          "date": "04-01-2027",
+          "bench": "AHMEDABAD",
+          "bench_id": "124438",
+          "pdf_id": "114214",
+          "url": "https://cestat.gov.in/openfilec/124438/114214",
+          "result_type": "regular",
+          "uploaded_at": "2027-01-01 11:16:43",
+          "bench_type": "DIVISION BENCH",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 3,
+          "text_status": "text_extracted",
+          "matches": []
+        }
+      ],
       "error": ""
     },
     {
@@ -525,10 +541,10 @@
           "result_type": "regular",
           "uploaded_at": "2026-12-31 15:23:48",
           "bench_type": "CST(DB)",
-          "status": "checked_no_match",
-          "error": "",
-          "pages": 1,
-          "text_status": "text_extracted",
+          "status": "failed",
+          "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /openfilec/133568/114174 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7f2095c1ce30>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))",
+          "pages": 0,
+          "text_status": "not_processed",
           "matches": []
         },
         {
@@ -641,10 +657,10 @@
           "result_type": "regular",
           "uploaded_at": "2026-12-31 15:17:08",
           "bench_type": "CUSTOM (DB)",
-          "status": "checked_no_match",
-          "error": "",
-          "pages": 5,
-          "text_status": "text_extracted",
+          "status": "failed",
+          "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /openfilec/107079/114169 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7f2095c1f890>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))",
+          "pages": 0,
+          "text_status": "not_processed",
           "matches": []
         }
       ],
@@ -784,6 +800,21 @@
           "pages": 2,
           "text_status": "text_extracted",
           "matches": []
+        },
+        {
+          "date": "04-01-2027",
+          "bench": "MUMBAI",
+          "bench_id": "127482",
+          "pdf_id": "114217",
+          "url": "https://cestat.gov.in/openfilec/127482/114217",
+          "result_type": "regular",
+          "uploaded_at": "2027-01-01 12:14:41",
+          "bench_type": "CENTRAL REGISTRY",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
         }
       ],
       "error": ""
@@ -794,8 +825,24 @@
         "value": "124438",
         "name": "AHMEDABAD"
       },
-      "status": "success_empty",
-      "pdfs": [],
+      "status": "success_with_links",
+      "pdfs": [
+        {
+          "date": "05-01-2027",
+          "bench": "AHMEDABAD",
+          "bench_id": "124438",
+          "pdf_id": "114215",
+          "url": "https://cestat.gov.in/openfilec/124438/114215",
+          "result_type": "regular",
+          "uploaded_at": "2027-01-01 11:16:54",
+          "bench_type": "DIVISION BENCH",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 2,
+          "text_status": "text_extracted",
+          "matches": []
+        }
+      ],
       "error": ""
     },
     {
@@ -1232,6 +1279,21 @@
           "pages": 2,
           "text_status": "text_extracted",
           "matches": []
+        },
+        {
+          "date": "05-01-2027",
+          "bench": "MUMBAI",
+          "bench_id": "127482",
+          "pdf_id": "114218",
+          "url": "https://cestat.gov.in/openfilec/127482/114218",
+          "result_type": "regular",
+          "uploaded_at": "2027-01-01 12:15:44",
+          "bench_type": "CENTRAL REGISTRY",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
         }
       ],
       "error": ""
@@ -1242,8 +1304,24 @@
         "value": "124438",
         "name": "AHMEDABAD"
       },
-      "status": "success_empty",
-      "pdfs": [],
+      "status": "success_with_links",
+      "pdfs": [
+        {
+          "date": "06-01-2027",
+          "bench": "AHMEDABAD",
+          "bench_id": "124438",
+          "pdf_id": "114216",
+          "url": "https://cestat.gov.in/openfilec/124438/114216",
+          "result_type": "regular",
+          "uploaded_at": "2027-01-01 11:17:07",
+          "bench_type": "DIVISION BENCH",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 3,
+          "text_status": "text_extracted",
+          "matches": []
+        }
+      ],
       "error": ""
     },
     {
@@ -1689,6 +1767,21 @@
               ]
             }
           ]
+        },
+        {
+          "date": "06-01-2027",
+          "bench": "MUMBAI",
+          "bench_id": "127482",
+          "pdf_id": "114219",
+          "url": "https://cestat.gov.in/openfilec/127482/114219",
+          "result_type": "regular",
+          "uploaded_at": "2027-01-01 12:16:21",
+          "bench_type": "CENTRAL REGISTRY",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 2,
+          "text_status": "text_extracted",
+          "matches": []
         }
       ],
       "error": ""
@@ -1699,8 +1792,24 @@
         "value": "124438",
         "name": "AHMEDABAD"
       },
-      "status": "success_empty",
-      "pdfs": [],
+      "status": "success_with_links",
+      "pdfs": [
+        {
+          "date": "07-01-2027",
+          "bench": "AHMEDABAD",
+          "bench_id": "124438",
+          "pdf_id": "114222",
+          "url": "https://cestat.gov.in/openfilec/124438/114222",
+          "result_type": "regular",
+          "uploaded_at": "2027-01-01 16:16:25",
+          "bench_type": "SINGLE MEMBER (SM)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 2,
+          "text_status": "text_extracted",
+          "matches": []
+        }
+      ],
       "error": ""
     },
     {
@@ -2187,6 +2296,21 @@
           "result_type": "regular",
           "uploaded_at": "2026-12-31 17:10:48",
           "bench_type": "EXCISE (DB)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "07-01-2027",
+          "bench": "MUMBAI",
+          "bench_id": "127482",
+          "pdf_id": "114220",
+          "url": "https://cestat.gov.in/openfilec/127482/114220",
+          "result_type": "regular",
+          "uploaded_at": "2027-01-01 12:16:38",
+          "bench_type": "CENTRAL REGISTRY",
           "status": "checked_no_match",
           "error": "",
           "pages": 1,
