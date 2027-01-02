@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-02T04:10:00+05:30",
-  "start_date": "02-01-2027",
-  "end_date": "08-01-2027",
+  "generated_at": "2027-01-03T01:53:12+05:30",
+  "start_date": "03-01-2027",
+  "end_date": "09-01-2027",
   "days": 7,
   "keywords": [
     "ACC Limited",
@@ -22,7 +22,7 @@
     "AIR CARGO COMPLEX"
   ],
   "suppressions": {
-    "ACC Limited (near ACC IMPORT)": 94,
+    "ACC Limited (near ACC IMPORT)": 100,
     "ACC Limited (near CUSTOMS ACC)": 8,
     "ACC Limited (near CC ACC)": 6
   },
@@ -65,96 +65,6 @@
     }
   ],
   "results": [
-    {
-      "requested_date": "02-01-2027",
-      "bench": {
-        "value": "124438",
-        "name": "AHMEDABAD"
-      },
-      "status": "success_empty",
-      "pdfs": [],
-      "error": ""
-    },
-    {
-      "requested_date": "02-01-2027",
-      "bench": {
-        "value": "109120",
-        "name": "ALLAHABAD"
-      },
-      "status": "success_empty",
-      "pdfs": [],
-      "error": ""
-    },
-    {
-      "requested_date": "02-01-2027",
-      "bench": {
-        "value": "129525",
-        "name": "BANGALORE"
-      },
-      "status": "success_empty",
-      "pdfs": [],
-      "error": ""
-    },
-    {
-      "requested_date": "02-01-2027",
-      "bench": {
-        "value": "104044",
-        "name": "CHANDIGARH"
-      },
-      "status": "success_empty",
-      "pdfs": [],
-      "error": ""
-    },
-    {
-      "requested_date": "02-01-2027",
-      "bench": {
-        "value": "133568",
-        "name": "CHENNAI"
-      },
-      "status": "success_empty",
-      "pdfs": [],
-      "error": ""
-    },
-    {
-      "requested_date": "02-01-2027",
-      "bench": {
-        "value": "107079",
-        "name": "DELHI"
-      },
-      "status": "success_empty",
-      "pdfs": [],
-      "error": ""
-    },
-    {
-      "requested_date": "02-01-2027",
-      "bench": {
-        "value": "136507",
-        "name": "HYDERABAD"
-      },
-      "status": "success_empty",
-      "pdfs": [],
-      "error": ""
-    },
-    {
-      "requested_date": "02-01-2027",
-      "bench": {
-        "value": "119315",
-        "name": "KOLKATA"
-      },
-      "status": "success_empty",
-      "pdfs": [],
-      "error": ""
-    },
-    {
-      "requested_date": "02-01-2027",
-      "bench": {
-        "value": "127482",
-        "name": "MUMBAI"
-      },
-      "status": "success_empty",
-      "pdfs": [],
-      "error": ""
-    },
     {
       "requested_date": "03-01-2027",
       "bench": {
@@ -251,9 +161,25 @@
         "value": "124438",
         "name": "AHMEDABAD"
       },
-      "status": "failed",
-      "pdfs": [],
-      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7fee72b1fce0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
+      "status": "success_with_links",
+      "pdfs": [
+        {
+          "date": "04-01-2027",
+          "bench": "AHMEDABAD",
+          "bench_id": "124438",
+          "pdf_id": "114214",
+          "url": "https://cestat.gov.in/openfilec/124438/114214",
+          "result_type": "regular",
+          "uploaded_at": "2027-01-01 11:16:43",
+          "bench_type": "DIVISION BENCH",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 3,
+          "text_status": "text_extracted",
+          "matches": []
+        }
+      ],
+      "error": ""
     },
     {
       "requested_date": "04-01-2027",
@@ -343,9 +269,40 @@
         "value": "104044",
         "name": "CHANDIGARH"
       },
-      "status": "failed",
-      "pdfs": [],
-      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7fee722adbb0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
+      "status": "success_with_links",
+      "pdfs": [
+        {
+          "date": "04-01-2027",
+          "bench": "CHANDIGARH",
+          "bench_id": "104044",
+          "pdf_id": "114134",
+          "url": "https://cestat.gov.in/openfilec/104044/114134",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-31 11:36:34",
+          "bench_type": "SINGLE MEMBER (SM)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "04-01-2027",
+          "bench": "CHANDIGARH",
+          "bench_id": "104044",
+          "pdf_id": "114156",
+          "url": "https://cestat.gov.in/openfilec/104044/114156",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-31 14:18:39",
+          "bench_type": "CENTRAL REGISTRY",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        }
+      ],
+      "error": ""
     },
     {
       "requested_date": "04-01-2027",
@@ -602,9 +559,85 @@
         "value": "127482",
         "name": "MUMBAI"
       },
-      "status": "failed",
-      "pdfs": [],
-      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7fee72997350>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
+      "status": "success_with_links",
+      "pdfs": [
+        {
+          "date": "04-01-2027",
+          "bench": "MUMBAI",
+          "bench_id": "127482",
+          "pdf_id": "114150",
+          "url": "https://cestat.gov.in/openfilec/127482/114150",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-31 13:47:23",
+          "bench_type": "CUSTOM (DB)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 2,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "04-01-2027",
+          "bench": "MUMBAI",
+          "bench_id": "127482",
+          "pdf_id": "114163",
+          "url": "https://cestat.gov.in/openfilec/127482/114163",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-31 15:07:37",
+          "bench_type": "SERVICE TAX (DB)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "04-01-2027",
+          "bench": "MUMBAI",
+          "bench_id": "127482",
+          "pdf_id": "114197",
+          "url": "https://cestat.gov.in/openfilec/127482/114197",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-31 16:55:16",
+          "bench_type": "SINGLE MEMBER (SM)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "04-01-2027",
+          "bench": "MUMBAI",
+          "bench_id": "127482",
+          "pdf_id": "114203",
+          "url": "https://cestat.gov.in/openfilec/127482/114203",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-31 17:09:19",
+          "bench_type": "EXCISE (DB)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 2,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "04-01-2027",
+          "bench": "MUMBAI",
+          "bench_id": "127482",
+          "pdf_id": "114217",
+          "url": "https://cestat.gov.in/openfilec/127482/114217",
+          "result_type": "regular",
+          "uploaded_at": "2027-01-01 12:14:41",
+          "bench_type": "CENTRAL REGISTRY",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        }
+      ],
+      "error": ""
     },
     {
       "requested_date": "05-01-2027",
@@ -913,11 +946,21 @@
           "result_type": "regular",
           "uploaded_at": "2026-12-31 15:17:31",
           "bench_type": "CUSTOM (DB)",
-          "status": "failed",
-          "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /openfilec/107079/114170 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7fee722d1760>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))",
-          "pages": 0,
-          "text_status": "not_processed",
-          "matches": []
+          "status": "matched",
+          "error": "",
+          "pages": 2,
+          "text_status": "text_extracted",
+          "matches": [
+            {
+              "keyword": "Shree",
+              "page": 2,
+              "snippet": "…COMMISSIONER OF CUSTOM IMPORT-NEW DELHI ICD TKD V. LAKSHMIKUMARAN, ADV./DR CESTAT.FILING@LAKSHMISRI.COM 13 C/51931/2024 SHREE RIDHI SIDHI CHEMICALS COMMISSIONER OF CUSTOMS-NEW DELHI PANKAJ MALIK, C.A/DR P_MASSOCIATES@YAHOO.CO.IN 14 C/52323/2024…",
+              "confidence": "standard",
+              "matched_texts": [
+                "SHREE"
+              ]
+            }
+          ]
         }
       ],
       "error": ""
@@ -2568,6 +2611,96 @@
           "matches": []
         }
       ],
+      "error": ""
+    },
+    {
+      "requested_date": "09-01-2027",
+      "bench": {
+        "value": "124438",
+        "name": "AHMEDABAD"
+      },
+      "status": "success_empty",
+      "pdfs": [],
+      "error": ""
+    },
+    {
+      "requested_date": "09-01-2027",
+      "bench": {
+        "value": "109120",
+        "name": "ALLAHABAD"
+      },
+      "status": "success_empty",
+      "pdfs": [],
+      "error": ""
+    },
+    {
+      "requested_date": "09-01-2027",
+      "bench": {
+        "value": "129525",
+        "name": "BANGALORE"
+      },
+      "status": "success_empty",
+      "pdfs": [],
+      "error": ""
+    },
+    {
+      "requested_date": "09-01-2027",
+      "bench": {
+        "value": "104044",
+        "name": "CHANDIGARH"
+      },
+      "status": "success_empty",
+      "pdfs": [],
+      "error": ""
+    },
+    {
+      "requested_date": "09-01-2027",
+      "bench": {
+        "value": "133568",
+        "name": "CHENNAI"
+      },
+      "status": "success_empty",
+      "pdfs": [],
+      "error": ""
+    },
+    {
+      "requested_date": "09-01-2027",
+      "bench": {
+        "value": "107079",
+        "name": "DELHI"
+      },
+      "status": "success_empty",
+      "pdfs": [],
+      "error": ""
+    },
+    {
+      "requested_date": "09-01-2027",
+      "bench": {
+        "value": "136507",
+        "name": "HYDERABAD"
+      },
+      "status": "success_empty",
+      "pdfs": [],
+      "error": ""
+    },
+    {
+      "requested_date": "09-01-2027",
+      "bench": {
+        "value": "119315",
+        "name": "KOLKATA"
+      },
+      "status": "success_empty",
+      "pdfs": [],
+      "error": ""
+    },
+    {
+      "requested_date": "09-01-2027",
+      "bench": {
+        "value": "127482",
+        "name": "MUMBAI"
+      },
+      "status": "success_empty",
+      "pdfs": [],
       "error": ""
     }
   ]
